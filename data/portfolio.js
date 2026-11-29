@@ -153,18 +153,18 @@ window.portfolioData = {
     }
   ],
   certifications: [
-    { title: "Networking Devices and Basic Configuration", issuer: "Cisco Networking Academy", issued: "Apr 07, 2026", verify: "https://www.credly.com/badges/dcc9e02d-baab-42ec-9eac-749c68d8b550" },
+    { title: "Networking Devices and Initial Configuration", issuer: "Cisco Networking Academy", issued: "Apr 07, 2026", verify: "https://www.credly.com/badges/dcc9e02d-baab-42ec-9eac-749c68d8b550" },
     { title: "Networking Basics", issuer: "Cisco Networking Academy", issued: "Apr 05, 2026", verify: "https://www.credly.com/badges/da023fab-794d-477b-84df-a6b64de7afcf" },
     { title: "Introduction to Cybersecurity", issuer: "Cisco Networking Academy", issued: "Mar 28, 2026", verify: "https://www.credly.com/badges/e408b8f6-a1d6-40e4-84d6-0425c9c29c73" },
     { title: "Cybersecurity & AI Safety Awareness for Employees", issuer: "Udemy", issued: "Feb 24, 2026", verify: "https://ude.my/UC-31f89115-5d93-442d-81f6-6624055dca17" },
     { title: "Ultimate IT Networking Fundamentals Mastery Course", issuer: "Udemy", issued: "Oct 21, 2025", verify: "https://ude.my/UC-9715bffa-63bd-416c-882d-56bf065bcc9f" },
     { title: "Microsoft Excel - Beginner to Advance with Example", issuer: "Udemy", issued: "Oct 21, 2025", verify: "https://ude.my/UC-7c0fb94a-b23a-43e6-9c70-d9355ab82136" }
     ,{ title: "Microsoft Office Specialist: Excel (Office 2016)", issuer: "Microsoft", issued: "May 2025", verify: "" },
-    { title: "Microsoft Cybersecurity Course: Security, Compliance, and Identity Fundamentals", issuer: "TESDA", issued: "Apr 09, 2026", verify: "" },
-    { title: "Setting Up Computer Servers", issuer: "TESDA", issued: "Jul 29, 2023", verify: "" },
-    { title: "Setting Up Computer Networks", issuer: "TESDA", issued: "Jul 28, 2023", verify: "" },
-    { title: "Installing and Configuring Computer Systems", issuer: "TESDA", issued: "Jul 16, 2023", verify: "" },
-    { title: "Introduction to Computer Systems Servicing", issuer: "TESDA", issued: "Jul 16, 2023", verify: "" },
+    { title: "Microsoft Cybersecurity Course: Security, Compliance, and Identity Fundamentals", issuer: "TESDA", issued: "Apr 09, 2026", verify: "", credentialId: "nsFGJsoxwT" },
+    { title: "Setting Up Computer Servers", issuer: "TESDA", issued: "Jul 29, 2023", verify: "", credentialId: "C2bLm8comD" },
+    { title: "Setting Up Computer Networks", issuer: "TESDA", issued: "Jul 28, 2023", verify: "", credentialId: "LCTGUJePeT" },
+    { title: "Installing and Configuring Computer Systems", issuer: "TESDA", issued: "Jul 16, 2023", verify: "", credentialId: "GRRNFu7fMU" },
+    { title: "Introduction to Computer Systems Servicing", issuer: "TESDA", issued: "Jul 16, 2023", verify: "", credentialId: "4ixzfFVGcO" },
     { title: "Excel Analytics: Linear Regression Analysis in MS Excel", issuer: "Udemy", issued: "Oct 21, 2025", verify: "https://ude.my/UC-0ac2673f-18a7-451c-919b-712cbc13d46b" }
   ],
   projects: [

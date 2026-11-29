@@ -142,7 +142,7 @@
   $$('[data-theme-toggle]').forEach((button) => button.remove());
 
   $$('.cv-btn').forEach((button) => {
-    button.innerHTML = `${icon('download-simple')}<span>Download CV</span>`;
+    button.href = `${base}resume.html`; button.removeAttribute('target'); button.innerHTML = `${icon('file-text')}<span>View Resume</span>`;
   });
 
   $$('.btn').forEach((button) => {
@@ -151,7 +151,7 @@
     if (text.includes('get in touch') || text.includes('send email')) {
       button.innerHTML = `${icon('envelope-simple')}<span>${escapeHtml(originalText.replace(/^[^A-Za-z]+/, ''))}</span>`;
     } else if (text.includes('download cv')) {
-      button.innerHTML = `${icon('download-simple')}<span>Download CV</span>`;
+      button.href = `${base}resume.html`; button.removeAttribute('target'); button.innerHTML = `${icon('file-text')}<span>View Resume</span>`;
     } else if (text.includes('view github')) {
       button.innerHTML = `${icon('github-logo')}<span>View GitHub</span>`;
     }
@@ -317,17 +317,11 @@
       </div>`).join('');
   }
 
-  const credlyRefs = {
-    'Networking Devices and Basic Configuration': 'https://www.credly.com/earner/earned/badge/dcc9e02d-baab-42ec-9eac-749c68d8b550',
-    'Networking Basics': 'https://www.credly.com/earner/earned/badge/da023fab-794d-477b-84df-a6b64de7afcf',
-    'Introduction to Cybersecurity': 'https://www.credly.com/earner/earned/badge/e408b8f6-a1d6-40e4-84d6-0425c9c29c73'
-  };
-  const extraCredlyRef = 'https://www.credly.com/earner/earned/badge/8deac90f-d87f-4811-b2d3-037672af05d2';
   const certifications = $('[data-certifications]');
   if (certifications) {
     const cards = data.certifications.map((item) => {
-      const isCredly = Boolean(credlyRefs[item.title] || (item.verify || '').includes('credly.com'));
-      const verifyUrl = credlyRefs[item.title] || item.verify;
+      const isCredly = Boolean((item.verify || '').includes('credly.com'));
+      const verifyUrl = item.verify;
       return `
         <article class="list-tile credential-card">
           <span class="credential-icon" aria-hidden="true">${icon(isCredly ? 'seal-check' : 'certificate')}</span>
@@ -335,20 +329,10 @@
             <span class="credential-provider">${isCredly ? 'CREDLY / CISCO' : 'TRAINING / CREDENTIAL'}</span>
             <strong>${escapeHtml(item.title)}</strong>
             <p class="muted">${escapeHtml(item.issuer)} · ${escapeHtml(item.issued)}</p>
-            ${verifyUrl ? `<a href="${escapeHtml(verifyUrl)}" target="_blank" rel="noopener noreferrer">${icon('arrow-square-out')}<span>${isCredly ? 'Open Credly badge' : 'View credential'}</span></a>` : '<p class="muted">Certificate available on request.</p>'}
+            ${verifyUrl ? `<a href="${escapeHtml(verifyUrl)}" target="_blank" rel="noopener noreferrer">${icon('arrow-square-out')}<span>${isCredly ? 'Open Credly badge' : 'View credential'}</span></a>` : (item.credentialId ? `<p class="muted">Certificate code: ${escapeHtml(item.credentialId)}</p><a href="mailto:tesdaonlineprogram@tesda.gov.ph">Request TESDA verification</a>` : '<p class="muted">Certificate available on request.</p>')}
           </div>
         </article>`;
     });
-    cards.push(`
-      <article class="list-tile credential-card credential-reference">
-        <span class="credential-icon" aria-hidden="true">${icon('seal-check')}</span>
-        <div class="credential-card__body">
-          <span class="credential-provider">CREDLY REFERENCE</span>
-          <strong>Additional Credly badge</strong>
-          <p class="muted">Badge title is intentionally not guessed. Reference ID: 8deac90f-d87f-4811-b2d3-037672af05d2</p>
-          <a href="${extraCredlyRef}" target="_blank" rel="noopener noreferrer">${icon('arrow-square-out')}<span>Open badge reference</span></a>
-        </div>
-      </article>`);
     certifications.innerHTML = cards.join('');
   }
 
