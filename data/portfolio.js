@@ -55,7 +55,8 @@ window.portfolioData = {
     body: [
       "My strongest work sits at the intersection of reliable operations and repeatable process: diagnose the real issue, stabilize the environment, automate repetitive checks, make health visible, and document what changed.",
       "I have supported Linux/cPanel and WordPress environments, server migrations, DNS and SSL administration, backup and recovery, endpoint security, GLPI workflows, user provisioning, incident handling, and Bash-driven automation.",
-      "I prefer practical systems that are easy for the next operator to understand, validate, recover, and improve."
+      "I prefer practical systems that are easy for the next operator to understand, validate, recover, and improve.",
+      "AI-assisted development: I use AI tools to support planning, scripting, coding, troubleshooting, and documentation for complex projects, with human review, testing, and deployment oversight. Routine IT administration and earned credentials are listed separately."
     ],
     focus: ["Operate production systems", "Automate repeatable work", "Monitor health and warnings", "Document for recovery and handoff"]
   },
@@ -101,8 +102,8 @@ window.portfolioData = {
       bullets: [
         "Administer Linux/cPanel hosting and WordPress environments using SSH, cPanel/WHM, Cloudflare, DNS, SSL/TLS, backups, permissions, log review, and production troubleshooting across multiple client websites.",
         "Support server migrations, infrastructure cutovers, backup/restore validation, uptime monitoring, website availability checks, and SSL verification.",
-        "Develop Bash-based IT automation and GLPI workflows for asset/ticket management, monitoring, backup transfers, recurring checks, incident response, and documentation, reducing monthly manual IT inspection effort by approximately 90%.",
-        "Develop Google Workspace security monitoring, API integrations, and internal business application workflows; support ongoing timekeeping and payroll review improvements."
+        "Develop AI-assisted Bash-based IT automation and GLPI workflows for asset/ticket management, monitoring, backup transfers, recurring checks, incident response, and documentation, reducing monthly manual IT inspection effort by approximately 90%.",
+        "Develop AI-assisted Google Workspace security monitoring, API integrations, and internal business application workflows; support ongoing timekeeping and payroll review improvements."
       ],
       technologies: ["Linux", "cPanel / WHM", "WordPress", "Bash", "GLPI 11", "n8n", "REST APIs"]
     },
@@ -171,7 +172,7 @@ window.portfolioData = {
     {
       id: "primeview-nexus",
       slug: "primeview-nexus",
-      title: "PrimeView Nexus",
+      title: "PrimeView Nexus (AI-Assisted)",
       shortDescription: "An internal web platform for employee self-service, HR, attendance and timesheet reviews, payroll, IT operations, and administration.",
       fullDescription: "PrimeView Nexus is a role-based internal business operations web application built for PrimeView. Its current modules cover employee workspaces, HR and leave requests, tasks and calendars, workforce timekeeping and reviews, payroll and payslips, IT assets and monitoring, software subscriptions, and system administration. The platform is actively maintained; features still awaiting QA or completion are distinguished from delivered modules.",
       thumbnail: "nexus-real-screenshots-redacted/12-it-monitoring-dashboard.webp",
@@ -219,7 +220,7 @@ window.portfolioData = {
       status: "Ongoing",
       featured: true,
       problem: "Employee operations, attendance, leave, payroll reviews, IT assets, monitoring, and administrative work needed a consistent, permission-controlled workspace instead of fragmented tools and manual handoffs.",
-      role: "Application design and implementation, PHP and database maintenance, authentication and permission controls, server-side deployment and troubleshooting, operational integrations, and testing.",
+      role: "AI-assisted application design and implementation, PHP and database maintenance, authentication and permission controls, server-side deployment and troubleshooting, operational integrations, and testing.",
       implemented: [
         "Authenticated user accounts, session handling, access permissions, department and role management",
         "Employee workspace with My Task, Daily Task, team calendar and My Calendar",
