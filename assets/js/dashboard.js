@@ -108,6 +108,7 @@
     projects: 'squares-four',
     experience: 'briefcase',
     'skills & tools': 'wrench',
+    'ai engineering': 'sparkle',
     contact: 'envelope-simple'
   };
   $$('.side-nav a').forEach((link) => {
@@ -225,6 +226,7 @@
     search.addEventListener('keydown', (event) => {
       if (event.key !== 'Enter') return;
       const query = search.value.trim().toLowerCase();
+      if (/^(ai|ai assisted|ai-assisted|ai engineering|chatgpt)(\b|$)/.test(query)) { location.href = `${base}ai-assisted/`; return; }
       if (!query) return;
       const project = data.projects.find((item) => (
         `${item.title} ${item.shortDescription} ${item.category} ${item.technologies.join(' ')}`
