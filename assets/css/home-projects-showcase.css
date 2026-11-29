@@ -204,7 +204,7 @@
 .home-projects-showcase__media{
   height:calc(100% - 22px);
   overflow:hidden;
-  background:#090c09;
+  background:#f1f5f9;
 }
 .home-projects-showcase__media img{
   display:block;
@@ -277,7 +277,7 @@
 .home-projects-showcase[data-single-project="true"] .home-projects-showcase__media img {
   object-fit:contain;
   object-position:center top;
-  background:#08120e;
+  background:#e2e8f0;
 }
 .home-projects-showcase[data-single-project="true"] .home-projects-showcase__track {
   will-change:auto;
