@@ -159,7 +159,7 @@ window.portfolioData = {
     { title: "Cybersecurity & AI Safety Awareness for Employees", issuer: "Udemy", issued: "Feb 24, 2026", verify: "https://ude.my/UC-31f89115-5d93-442d-81f6-6624055dca17" },
     { title: "Ultimate IT Networking Fundamentals Mastery Course", issuer: "Udemy", issued: "Oct 21, 2025", verify: "https://ude.my/UC-9715bffa-63bd-416c-882d-56bf065bcc9f" },
     { title: "Microsoft Excel - Beginner to Advance with Example", issuer: "Udemy", issued: "Oct 21, 2025", verify: "https://ude.my/UC-7c0fb94a-b23a-43e6-9c70-d9355ab82136" }
-    ,{ title: "Microsoft Office Specialist: Excel (Office 2016)", issuer: "Microsoft", issued: "May 2025", verify: "" },
+    ,{ title: "Microsoft Office Specialist: Excel (Office 2016)", issuer: "Microsoft", issued: "May 2025", verify: "https://www.credly.com/badges/8deac90f-d87f-4811-b2d3-037672af05d2/public_url" },
     { title: "Microsoft Cybersecurity Course: Security, Compliance, and Identity Fundamentals", issuer: "TESDA", issued: "Apr 09, 2026", verify: "", credentialId: "nsFGJsoxwT" },
     { title: "Setting Up Computer Servers", issuer: "TESDA", issued: "Jul 29, 2023", verify: "", credentialId: "C2bLm8comD" },
     { title: "Setting Up Computer Networks", issuer: "TESDA", issued: "Jul 28, 2023", verify: "", credentialId: "LCTGUJePeT" },
