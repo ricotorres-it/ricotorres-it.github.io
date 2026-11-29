@@ -13,12 +13,12 @@ window.portfolioData = {
     currentRole: "Junior System Administrator",
     company: "PrimeView",
     location: "San Jose Del Monte, Bulacan, Philippines",
-    headline: "I keep production systems stable, secure, and easy to operate.",
+    headline: "I help businesses run reliable IT systems, automate repetitive work, and resolve technical issues.",
     summary: "Hands-on experience across Linux/cPanel hosting, WordPress administration, server migrations, DNS and SSL, monitoring, backup and recovery, endpoint security, GLPI, technical support, and Bash-driven automation for production environments.",
     quote: "Build. Automate. Solve. Repeat.",
     avatar: "assets/images/avatar.png",
     cv: "assets/files/Rico_Torres_CV.pdf",
-    specialties: ["System Administration", "Web Hosting", "IT Automation", "Web Development"]
+    specialties: ["System Administration", "Technical Support", "n8n Automation", "WordPress", "Web Hosting"]
   },
   stats: [
     {
@@ -73,7 +73,7 @@ window.portfolioData = {
     {
       title: "Automation & Monitoring",
       description: "Recurring operational checks, availability monitoring, SSL validation, backup workflows, scheduled tasks, and health reporting.",
-      items: ["Bash", "Cron", "PowerShell", "Batch", "UptimeRobot", "SSL Monitoring", "Server Health", "Operational Reporting"]
+      items: ["n8n", "REST APIs", "Webhooks", "Bash", "Cron", "PowerShell", "Batch", "UptimeRobot", "SSL Monitoring", "Server Health", "Operational Reporting"]
     },
     {
       title: "IT Operations",
@@ -88,7 +88,7 @@ window.portfolioData = {
     {
       title: "Data & Supporting Tools",
       description: "Engineering, remote-support, data, backup, and business platforms used across infrastructure and operations.",
-      items: ["GitHub", "REST APIs", "Acronis", "AnyDesk", "Microsoft Excel", "SAP", "WMS"]
+      items: ["GitHub", "PostgreSQL", "Supabase", "REST APIs", "Acronis", "AnyDesk", "Microsoft Excel", "SAP", "WMS"]
     }
   ],
   experience: [
@@ -101,9 +101,10 @@ window.portfolioData = {
       bullets: [
         "Administer Linux/cPanel hosting and WordPress environments using SSH, cPanel/WHM, Cloudflare, DNS, SSL/TLS, backups, permissions, log review, and production troubleshooting across multiple client websites.",
         "Support server migrations, infrastructure cutovers, backup/restore validation, uptime monitoring, website availability checks, and SSL verification.",
-        "Develop Bash-based IT automation and GLPI workflows for asset/ticket management, monitoring, backup transfers, recurring checks, incident response, and documentation, reducing monthly manual IT inspection effort by approximately 90%."
+        "Develop Bash-based IT automation and GLPI workflows for asset/ticket management, monitoring, backup transfers, recurring checks, incident response, and documentation, reducing monthly manual IT inspection effort by approximately 90%.",
+        "Develop Google Workspace security monitoring, API integrations, and internal business application workflows; support ongoing timekeeping and payroll review improvements."
       ],
-      technologies: ["Linux", "cPanel / WHM", "WordPress", "Bash", "GLPI 11", "Infrastructure"]
+      technologies: ["Linux", "cPanel / WHM", "WordPress", "Bash", "GLPI 11", "n8n", "REST APIs"]
     },
     {
       role: "Technical Support Specialist (Tier 1)",
@@ -158,6 +159,13 @@ window.portfolioData = {
     { title: "Cybersecurity & AI Safety Awareness for Employees", issuer: "Udemy", issued: "Feb 24, 2026", verify: "https://ude.my/UC-31f89115-5d93-442d-81f6-6624055dca17" },
     { title: "Ultimate IT Networking Fundamentals Mastery Course", issuer: "Udemy", issued: "Oct 21, 2025", verify: "https://ude.my/UC-9715bffa-63bd-416c-882d-56bf065bcc9f" },
     { title: "Microsoft Excel - Beginner to Advance with Example", issuer: "Udemy", issued: "Oct 21, 2025", verify: "https://ude.my/UC-7c0fb94a-b23a-43e6-9c70-d9355ab82136" }
+    ,{ title: "Microsoft Office Specialist: Excel (Office 2016)", issuer: "Microsoft", issued: "May 2025", verify: "" },
+    { title: "Microsoft Cybersecurity Course: Security, Compliance, and Identity Fundamentals", issuer: "TESDA", issued: "Apr 09, 2026", verify: "" },
+    { title: "Setting Up Computer Servers", issuer: "TESDA", issued: "Jul 29, 2023", verify: "" },
+    { title: "Setting Up Computer Networks", issuer: "TESDA", issued: "Jul 28, 2023", verify: "" },
+    { title: "Installing and Configuring Computer Systems", issuer: "TESDA", issued: "Jul 16, 2023", verify: "" },
+    { title: "Introduction to Computer Systems Servicing", issuer: "TESDA", issued: "Jul 16, 2023", verify: "" },
+    { title: "Excel Analytics: Linear Regression Analysis in MS Excel", issuer: "Udemy", issued: "Oct 21, 2025", verify: "https://ude.my/UC-0ac2673f-18a7-451c-919b-712cbc13d46b" }
   ],
   projects: [
     {

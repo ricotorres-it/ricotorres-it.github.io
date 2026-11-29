@@ -14,8 +14,8 @@
   }[char]));
   const assetUrl = (path) => new URL(`${base}${path}`, document.baseURI).href;
 
-  root.dataset.theme = 'dark';
-  $('meta[name="theme-color"]')?.setAttribute('content', '#050505');
+  root.dataset.theme = 'light';
+  $('meta[name="theme-color"]')?.setAttribute('content', '#f4f7fb');
 
   const fallbackIcon = (name) => `<span class="ph-icon icon-fallback" data-icon="${escapeHtml(name)}" aria-hidden="true">•</span>`;
   let icon = fallbackIcon;
@@ -326,16 +326,16 @@
   const certifications = $('[data-certifications]');
   if (certifications) {
     const cards = data.certifications.map((item) => {
-      const isCredly = Boolean(credlyRefs[item.title] || item.verify.includes('credly.com'));
+      const isCredly = Boolean(credlyRefs[item.title] || (item.verify || '').includes('credly.com'));
       const verifyUrl = credlyRefs[item.title] || item.verify;
       return `
         <article class="list-tile credential-card">
           <span class="credential-icon" aria-hidden="true">${icon(isCredly ? 'seal-check' : 'certificate')}</span>
           <div class="credential-card__body">
-            <span class="credential-provider">${isCredly ? 'CREDLY / CISCO' : 'VERIFIED COURSE'}</span>
+            <span class="credential-provider">${isCredly ? 'CREDLY / CISCO' : 'TRAINING / CREDENTIAL'}</span>
             <strong>${escapeHtml(item.title)}</strong>
             <p class="muted">${escapeHtml(item.issuer)} · ${escapeHtml(item.issued)}</p>
-            <a href="${escapeHtml(verifyUrl)}" target="_blank" rel="noopener noreferrer">${icon('arrow-square-out')}<span>${isCredly ? 'Open Credly badge' : 'Verify credential'}</span></a>
+            ${verifyUrl ? `<a href="${escapeHtml(verifyUrl)}" target="_blank" rel="noopener noreferrer">${icon('arrow-square-out')}<span>${isCredly ? 'Open Credly badge' : 'View credential'}</span></a>` : '<p class="muted">Certificate available on request.</p>'}
           </div>
         </article>`;
     });
