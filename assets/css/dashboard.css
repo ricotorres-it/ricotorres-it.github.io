@@ -218,3 +218,34 @@ body:has(.tools-dock) .nav-card{min-height:105px}
 body:has(.tools-dock) .projects-card,body:has(.tools-dock) .contact-card{min-height:260px}
 }
 @media(max-width:900px){:root .sidebar{background:#fff;border-color:#dbe3ee;box-shadow:0 8px 30px #17263b20}:root .side-nav a{background:#f1f5f9!important;color:#334155!important;border-color:#dbe3ee!important}:root .side-nav a[aria-current="page"],:root .side-nav a:hover{background:#1d4ed8!important;color:white!important;border-color:#1d4ed8!important;box-shadow:0 5px 15px #1d4ed820!important}:root .side-nav a[aria-current="page"] .nav-ico{color:#fff!important}:root .side-nav a[aria-current="page"]::before{background:#fff;color:#1d4ed8;border-color:#dbe3ee;box-shadow:none}:root .hero-card{min-height:300px}}
+
+/* Light theme contrast correction: override legacy high-specificity dark selectors. */
+html[data-theme="light"] .sidebar,html[data-theme="light"] .topbar{background:#fff!important;color:#17263b!important;border-color:#dbe3ee!important}
+html[data-theme="light"] .profile h1,html[data-theme="light"] .brand-copy strong{color:#17263b!important}
+html[data-theme="light"] .profile p,html[data-theme="light"] .brand-copy span,html[data-theme="light"] .copyright,html[data-theme="light"] .quote{color:#475569!important}
+html[data-theme="light"] .quote{background:#eff6ff!important;border-color:#dbeafe!important}
+html[data-theme="light"] .side-nav a{color:#334155!important}
+html[data-theme="light"] .side-nav a:hover,html[data-theme="light"] .side-nav a[aria-current="page"]{background:#e8efff!important;color:#1d4ed8!important;border-color:#d5e2fa!important}
+html[data-theme="light"] .nav-ico,html[data-theme="light"] .side-nav a[aria-current="page"] .nav-ico{color:#1d4ed8!important}
+html[data-theme="light"] .hero-card{background:linear-gradient(120deg,#fff 15%,#e8f0ff)!important;color:#17263b!important}
+html[data-theme="light"] .hero-card::after{display:none!important}
+html[data-theme="light"] .hero-copy h2{color:#17263b!important}
+html[data-theme="light"] .hero-copy h2 span{color:#1d4ed8!important}
+html[data-theme="light"] .hero-copy .headline{color:#334155!important}
+html[data-theme="light"] .specialties span,html[data-theme="light"] .chips span{background:#eff6ff!important;color:#234776!important;border-color:#dbeafe!important}
+html[data-theme="light"] .btn-primary,html[data-theme="light"] .cv-btn{background:#1d4ed8!important;color:#fff!important;border-color:#1d4ed8!important}
+html[data-theme="light"] .btn-primary:hover,html[data-theme="light"] .cv-btn:hover{background:#1e40af!important;color:#fff!important}
+html[data-theme="light"] .status-badge,html[data-theme="light"] .category-badge{background:#eff6ff!important;color:#234776!important;border-color:#bfdbfe!important}
+html[data-theme="light"] .status-badge.production{background:#dcfce7!important;color:#166534!important}
+html[data-theme="light"] .status-badge.ongoing{background:#fef3c7!important;color:#854d0e!important}
+html[data-theme="light"] .project-thumb,html[data-theme="light"] .project-detail-preview,html[data-theme="light"] .home-projects-showcase__browser,html[data-theme="light"] .home-projects-showcase__viewport{background:#f1f5f9!important;border-color:#dbe3ee!important}
+html[data-theme="light"] .project-thumb::before{background:none!important}
+html[data-theme="light"] .project-thumb::after,html[data-theme="light"] .project-detail-preview::before,html[data-theme="light"] .home-projects-showcase__chrome{background:#e2e8f0!important;border-color:#cbd5e1!important}
+html[data-theme="light"] .home-projects-showcase__folder{background:#dbeafe!important}
+html[data-theme="light"] .home-projects-showcase__folder::before,html[data-theme="light"] .home-projects-showcase__folder::after{border-color:#1d4ed8!important}
+html[data-theme="light"] .home-projects-showcase__browser img,html[data-theme="light"] .home-projects-showcase__image{background:#f1f5f9!important}
+html[data-theme="light"] .nx-3d-layout,html[data-theme="light"] .nx-3d-info,html[data-theme="light"] .nx-3d-face,html[data-theme="light"] .nx-3d-pick{background:#f8fafc!important;border-color:#cbd5e1!important}
+html[data-theme="light"] .nx-3d-face img,html[data-theme="light"] .nx-3d-pick img{background:#e2e8f0!important}
+html[data-theme="light"] .credential-reference{background:#f8fafc!important}
+html[data-theme="light"] .tool-tile,html[data-theme="light"] .capability-tile,html[data-theme="light"] .list-tile{background:#f8fafc;border-color:#dbe3ee;color:#334155}
+@media(max-width:900px){html[data-theme="light"] .sidebar{background:#fff!important;box-shadow:0 8px 28px #17263b22!important}html[data-theme="light"] .side-nav a{background:#f1f5f9!important}html[data-theme="light"] .side-nav a[aria-current="page"]{background:#1d4ed8!important;color:#fff!important}html[data-theme="light"] .side-nav a[aria-current="page"] .nav-ico{color:#fff!important}}
