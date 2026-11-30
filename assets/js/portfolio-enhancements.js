@@ -9,6 +9,9 @@
   const href=path=>new URL(base+path,document.baseURI).href;
   const create=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el;};
   const btn=(label,text,cls='pv-control')=>{const el=create('button',cls,text);el.type='button';el.setAttribute('aria-label',label);return el;};
+  const glyphs={"moon":"<path d=\"M20.5 14.3A8.5 8.5 0 0 1 9.7 3.5a8.5 8.5 0 1 0 10.8 10.8Z\"/>","sun":"<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4\"/>","search":"<circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m16 16 4 4\"/>","left":"<path d=\"m14 6-6 6 6 6\"/>","right":"<path d=\"m10 6 6 6-6 6\"/>","expand":"<path d=\"M14 3h7v7m0-7-7 7M10 21H3v-7m0 7 7-7\"/>","close":"<path d=\"m6 6 12 12M18 6 6 18\"/>","pause":"<path d=\"M9 5v14M15 5v14\"/>","play":"<path d=\"m8 5 12 7-12 7z\"/>"};
+  const setIcon=(el,kind)=>{el.innerHTML='<svg class="pv-ui-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'+glyphs[kind]+'</svg>';};
+  const iconButton=(label,kind,cls='pv-control')=>{const el=btn(label,'',cls);setIcon(el,kind);el.title=label;return el;};
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   const top=$('.top-actions');
   const themeKey='pv-portfolio-appearance';
@@ -16,11 +19,11 @@
     root.dataset.appearance=dark?'dark':'light';
     $('meta[name="theme-color"]')?.setAttribute('content',dark?'#101a2b':'#f4f7fb');
     const theme=$('[data-pv-theme]');
-    if(theme){theme.textContent=dark?'☀':'☾';theme.setAttribute('aria-pressed',String(dark));theme.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');theme.title=theme.getAttribute('aria-label');}
+    if(theme){setIcon(theme,dark?'sun':'moon');theme.setAttribute('aria-pressed',String(dark));theme.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');theme.title=theme.getAttribute('aria-label');}
   }
   let dark=false;try{dark=localStorage.getItem(themeKey)==='dark';}catch{}
   if(top){
-    const theme=btn('Switch to dark mode','☾','pv-control pv-theme-toggle');
+    const theme=iconButton('Switch to dark mode','moon','pv-control pv-theme-toggle');
     theme.dataset.pvTheme='';top.prepend(theme);
     theme.addEventListener('click',()=>{dark=!dark;applyTheme(dark);try{localStorage.setItem(themeKey,dark?'dark':'light');}catch{}});
   }
@@ -39,7 +42,7 @@
     if(input.parentNode)input.replaceWith(wrap);else top.prepend(wrap);
     wrap.append(input);
     input.setAttribute('role','combobox');input.setAttribute('aria-autocomplete','list');input.setAttribute('aria-expanded','false');input.setAttribute('aria-controls','pv-search-results');input.autocomplete='off';
-    const toggle=btn('Open portfolio search','⌕','pv-control pv-search-toggle');wrap.prepend(toggle);
+    const toggle=iconButton('Open portfolio search','search','pv-control pv-search-toggle');wrap.prepend(toggle);
     const popup=create('div','pv-search-results');popup.id='pv-search-results';popup.setAttribute('role','listbox');popup.hidden=true;wrap.append(popup);
     let matches=[],selected=-1;
     const close=()=>{popup.hidden=true;input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant');selected=-1;wrap.classList.remove('pv-search-open');};
@@ -74,14 +77,39 @@
     if(chips)details.append(chips);article.append(details);
   });
 
-  // The five existing decorative network nodes respond to pointer interaction.
+  // Label and highlight the actual infrastructure illustration, for pointer and keyboard.
   const network=$('.hero-network');
   if(network){
-    const tiles=$$('.network-tile',network),paths=$$('.network-flow path',network);
+    const tiles=$$('.network-tile',network),paths=$$('.network-flow path',network),hero=network.closest('.hero-card');
+    const names=['Server infrastructure — Linux and hosting','Cloud and DNS services','Security and backup','Systems engineering and coding','Infrastructure automation and operations'];
+    network.removeAttribute('aria-hidden');network.removeAttribute('focusable');
+    network.setAttribute('role','group');network.setAttribute('aria-label','Infrastructure illustration');
+    const tip=create('span','pv-network-tooltip');tip.setAttribute('role','tooltip');tip.hidden=true;hero?.append(tip);
+    let active=null;
+    function clear(){
+      active=null;network.classList.remove('pv-network-active');
+      tiles.forEach(t=>t.classList.remove('pv-tile-active'));
+      paths.forEach(p=>p.classList.remove('pv-path-active'));tip.hidden=true;
+    }
+    function show(tile,i){
+      clear();active=tile;network.classList.add('pv-network-active');tile.classList.add('pv-tile-active');
+      paths.forEach((p,n)=>p.classList.toggle('pv-path-active',i===4||i===n));
+      if(!hero)return;
+      tip.textContent=names[i]||'Infrastructure';tip.hidden=false;
+      const r=tile.getBoundingClientRect(),h=hero.getBoundingClientRect(),half=tip.offsetWidth/2;
+      tip.style.left=Math.max(half+8,Math.min(h.width-half-8,r.left-h.left+r.width/2))+'px';
+      const below=r.bottom-h.top+7;
+      tip.style.top=(below+tip.offsetHeight>h.height-8?Math.max(8,r.top-h.top-tip.offsetHeight-7):below)+'px';
+    }
     tiles.forEach((tile,i)=>{
-      tile.addEventListener('pointerenter',()=>{network.classList.add('pv-network-active');tile.classList.add('pv-tile-active');paths.forEach((p,n)=>p.classList.toggle('pv-path-active',i===4||i===n));});
-      tile.addEventListener('pointerleave',()=>{network.classList.remove('pv-network-active');tile.classList.remove('pv-tile-active');paths.forEach(p=>p.classList.remove('pv-path-active'));});
+      tile.setAttribute('tabindex','0');tile.setAttribute('role','img');tile.setAttribute('aria-label',names[i]||'Infrastructure');
+      tile.addEventListener('pointerenter',()=>show(tile,i));
+      tile.addEventListener('pointerleave',()=>{if(active===tile&&document.activeElement!==tile)clear();});
+      tile.addEventListener('focus',()=>show(tile,i));
+      tile.addEventListener('blur',()=>{if(active===tile)clear();});
+      tile.addEventListener('keydown',e=>{if(e.key==='Escape')clear();});
     });
+    window.addEventListener('resize',clear,{passive:true});
   }
 
   // Existing sanitized screenshots, selected by real labels, with manual navigation.
@@ -95,23 +123,36 @@
       if(desired.length){
         let current=0;
         const carousel=create('div','pv-showcase-controls');carousel.setAttribute('aria-label','Choose Nexus module');
-        const choices=create('div','pv-module-list');choices.setAttribute('aria-label','Select a screenshot');
+        const choices=create('div','pv-module-list');choices.setAttribute('role','tablist');choices.setAttribute('aria-label','Nexus modules');
         const status=create('div','pv-module-status');status.setAttribute('aria-live','polite');
-        const previous=btn('Previous module','←'),next=btn('Next module','→'),expand=btn('Enlarge current screenshot','↗');
+        const previous=iconButton('Previous module','left'),next=iconButton('Next module','right'),expand=iconButton('Enlarge current screenshot','expand');
         const actions=create('div','pv-module-actions');actions.append(previous,status,next,expand);
         carousel.append(choices,actions);copy.append(carousel);
         const dialog=create('dialog','pv-lightbox');dialog.setAttribute('aria-label','Enlarged Nexus screenshot');
-        const head=create('div','pv-lightbox-head');const caption=create('strong','');const closeButton=btn('Close enlarged screenshot','×');
+        const head=create('div','pv-lightbox-head');const caption=create('strong','');const closeButton=iconButton('Close enlarged screenshot','close');
         head.append(caption,closeButton);
         const large=create('img','pv-lightbox-img');large.decoding='async';
-        const controls=create('div','pv-lightbox-nav');const prevLarge=btn('Previous screenshot','←'),nextLarge=btn('Next screenshot','→');controls.append(prevLarge,nextLarge);
+        const controls=create('div','pv-lightbox-nav');const prevLarge=iconButton('Previous screenshot','left'),nextLarge=iconButton('Next screenshot','right');controls.append(prevLarge,nextLarge);
         dialog.append(head,large,controls);body.append(dialog);
-        const optionButtons=desired.map((idx,n)=>{const b=btn('Show '+labels[idx],labels[idx]||'Screenshot '+(idx+1),'pv-module-button');b.addEventListener('click',()=>show(n));choices.append(b);return b;});
+        const shortNames={11:'Monitoring',6:'HR',3:'Timekeeping',9:'Payroll',14:'Assets',15:'Domains'};
+        const panel=$('[data-home-project-viewport]',mount);if(panel){panel.id='pv-module-panel';panel.setAttribute('role','tabpanel');}
+        const optionButtons=desired.map((idx,n)=>{
+          const b=btn(labels[idx]||'Screenshot '+(idx+1),shortNames[idx]||labels[idx],'btn pv-module-button');
+          b.id='pv-module-tab-'+n;b.title=labels[idx]||'Screenshot';b.setAttribute('role','tab');
+          b.setAttribute('aria-controls','pv-module-panel');b.addEventListener('click',()=>show(n));choices.append(b);return b;
+        });
+        choices.addEventListener('keydown',e=>{
+          if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(e.key))return;
+          e.preventDefault();const n=e.key==='Home'?0:e.key==='End'?desired.length-1:current+(['ArrowLeft','ArrowUp'].includes(e.key)?-1:1);
+          show(n);optionButtons[current]?.focus();
+        });
         function show(n){
           current=(n+desired.length)%desired.length;const idx=desired[current],name=labels[idx]||'Nexus screenshot';
           const src=href(project.screenshots[idx]);image.src=src;image.alt=name+' — redacted Nexus screenshot';
           status.textContent=(current+1)+' / '+desired.length;
-          optionButtons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===current)));
+          optionButtons.forEach((b,i)=>{b.setAttribute('aria-selected',String(i===current));b.tabIndex=i===current?0:-1;});
+          panel?.setAttribute('aria-labelledby','pv-module-tab-'+current);
+          const address=$('.home-projects-showcase__address',browser);if(address)address.textContent=name;
           browser.setAttribute('aria-label','Enlarge '+name+' screenshot');
           if(!reduced.matches&&image.animate)image.animate([{opacity:.45},{opacity:1}],{duration:250,easing:'ease-out'});
           if(dialog.open){large.src=src;large.alt=image.alt;caption.textContent=name;}
@@ -130,19 +171,48 @@
     }
   }
 
-  // Local brand artwork with existing generic icons as fallback.
-  const brands={'Linux':'linux','cPanel / WHM':'cpanel','WordPress':'wordpress','Cloudflare':'cloudflare','GitHub':'github','AnyDesk':'anydesk','Bash':'gnubash','Bitdefender':'bitdefender','Tailscale':'tailscale','n8n':'n8n','PostgreSQL':'postgresql'};
+  // Local brand artwork plus an accessible, pausable tools marquee.
+  const brands={'Linux':'linux','cPanel / WHM':'cpanel','WordPress':'wordpress','Cloudflare':'cloudflare','GitHub':'github','AnyDesk':'anydesk','Bash':'gnubash','Bitdefender':'bitdefender','Tailscale':'tailscale','n8n':'n8n','PostgreSQL':'postgresql','ChatGPT':'openai','Slack':'slack','Google Workspace':'google'};
   const upgradeLogos=()=>{
     $$('.tool-chip,.tool-tile').forEach(tile=>{
       const name=tile.querySelector('.tool-chip > span:last-child, strong')?.textContent.trim()||tile.textContent.trim();
       const slug=Object.hasOwn(brands,name)?brands[name]:null;if(!slug||tile.querySelector('.pv-brand-logo'))return;
-      const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('class','pv-brand-logo');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');
-      const use=document.createElementNS('http://www.w3.org/2000/svg','use');use.setAttribute('href',href('assets/images/technology-logos.svg')+'#'+slug);svg.append(use);
+      const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+      svg.setAttribute('class','pv-brand-logo');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');svg.setAttribute('data-brand',slug);svg.setAttribute('focusable','false');
+      const use=document.createElementNS('http://www.w3.org/2000/svg','use');
+      use.setAttribute('href',href('assets/images/technology-logos.svg?v=20261130-v4')+'#'+slug);svg.append(use);
       const old=$('.ph-icon',tile);if(old)old.replaceWith(svg);
     });
   };
-  upgradeLogos();
-  const tools=$('[data-tools-marquee]');if(tools)new MutationObserver(upgradeLogos).observe(tools,{childList:true,subtree:true});
+  const tools=$('[data-tools-marquee]');
+  function initToolsCarousel(){
+    if(!tools||tools.dataset.pvCarousel)return;
+    const track=$('.tools-track',tools),dock=tools.closest('.tools-dock'),label=$('.tools-dock-label',dock||document);
+    if(!track||!dock||!label)return;
+    tools.dataset.pvCarousel='true';tools.setAttribute('role','region');
+    const control=iconButton('Pause technology carousel','pause','pv-control pv-tools-toggle');label.append(control);
+    let manual=false;
+    function sync(){
+      const running=!manual&&!reduced.matches;
+      let offset=0;
+      if(!running&&dock.classList.contains('pv-tools-running')){
+        try{offset=Math.max(0,-new DOMMatrixReadOnly(getComputedStyle(track).transform).m41);}catch{}
+      }
+      dock.classList.toggle('pv-tools-running',running);
+      control.hidden=reduced.matches;control.setAttribute('aria-pressed',String(!running));
+      const title=running?'Pause technology carousel':'Resume technology carousel';
+      setIcon(control,running?'pause':'play');control.title=title;control.setAttribute('aria-label',title);
+      tools.tabIndex=running?-1:0;
+      if(running)tools.scrollLeft=0;else if(offset)tools.scrollLeft=Math.min(offset,tools.scrollWidth-tools.clientWidth);
+    }
+    control.addEventListener('click',()=>{manual=!manual;sync();});
+    reduced.addEventListener?.('change',sync);
+    if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>dock.classList.toggle('pv-tools-offscreen',!entries[0]?.isIntersecting));observer.observe(dock);}
+    document.addEventListener('visibilitychange',()=>dock.classList.toggle('pv-tools-document-hidden',document.hidden));
+    sync();
+  }
+  upgradeLogos();initToolsCarousel();
+  if(tools)new MutationObserver(()=>{upgradeLogos();initToolsCarousel();}).observe(tools,{childList:true,subtree:true});
 
   // Show a loading indicator only while a real same-origin navigation is underway.
   const loading=create('div','pv-navigation-progress');loading.setAttribute('aria-hidden','true');body.append(loading);

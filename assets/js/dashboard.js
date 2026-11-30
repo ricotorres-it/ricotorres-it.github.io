@@ -435,5 +435,5 @@
   }
 
   body.classList.add('js-ready');
-  import(assetUrl('assets/js/portfolio-enhancements.js?v=20261130-v3')).catch(error => console.warn('Optional portfolio enhancements could not be loaded.', error));
+  import(assetUrl('assets/js/portfolio-enhancements.js?v=20261130-v4')).catch(error => console.warn('Optional portfolio enhancements could not be loaded.', error));
 })();

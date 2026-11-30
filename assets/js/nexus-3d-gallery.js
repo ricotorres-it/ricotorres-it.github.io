@@ -28,7 +28,7 @@
       </div>
       <div class="nx-3d-info">
         <div><span class="nx-3d-eyebrow">PRIMEVIEW NEXUS / LIVE UI</span><h3 data-nx-name></h3><p>Real application screenshot. Sensitive information blurred.</p></div>
-        <div class="nx-3d-actions"><button type="button" data-nx-prev aria-label="Previous screenshot">←</button><span data-nx-count aria-live="polite"></span><button type="button" data-nx-next aria-label="Next screenshot">→</button><button type="button" data-nx-open>Expand <span aria-hidden="true">↗</span></button></div>
+        <div class="nx-3d-actions"><button type="button" data-nx-prev aria-label="Previous screenshot"><svg class="pv-ui-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m14 6-6 6 6 6"/></svg></button><span data-nx-count aria-live="polite"></span><button type="button" data-nx-next aria-label="Next screenshot"><svg class="pv-ui-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m10 6 6 6-6 6"/></svg></button><button type="button" data-nx-open>Expand <svg class="pv-ui-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3h7v7m0-7-7 7M10 21H3v-7m0 7 7-7"/></svg></button></div>
       </div>
     </div>
     <div class="nx-3d-strip" aria-label="Choose screenshot">
@@ -36,7 +36,7 @@
         <img src="${esc(src)}" alt="" loading="lazy" decoding="async"><span>${esc(names[i])}</span></button>`).join('')}
     </div>
     <div class="nx-3d-lightbox" role="dialog" aria-modal="true" aria-label="Nexus screenshot enlarged" hidden>
-      <div class="nx-3d-lightbox-head"><strong data-nx-modal-title></strong><button type="button" data-nx-close aria-label="Close enlarged image">✕</button></div>
+      <div class="nx-3d-lightbox-head"><strong data-nx-modal-title></strong><button type="button" data-nx-close aria-label="Close enlarged image"><svg class="pv-ui-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
       <img data-nx-modal-image alt="">
     </div>`;
   const cylinder = gallery.querySelector('.nx-3d-cylinder');
