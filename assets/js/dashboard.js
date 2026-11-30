@@ -15,7 +15,29 @@
   const assetUrl = (path) => new URL(`${base}${path}`, document.baseURI).href;
 
   root.dataset.theme = 'light';
-  $('meta[name="theme-color"]')?.setAttribute('content', '#f4f7fb');
+  $('meta[name="theme-color"]')?.setAttribute('content', root.dataset.appearance === 'dark' ? '#101a2b' : '#f4f7fb');
+
+  const verifiedTools = [
+    { name: 'Linux', icon: 'terminal-window' },
+    { name: 'cPanel / WHM', icon: 'browser' },
+    { name: 'WordPress', icon: 'globe-simple' },
+    { name: 'Cloudflare', icon: 'cloud' },
+    { name: 'LiteSpeed', icon: 'lightning' },
+    { name: 'GLPI 11', icon: 'toolbox' },
+    { name: 'UptimeRobot', icon: 'activity' },
+    { name: 'GitHub', icon: 'github-logo' },
+    { name: 'ChatGPT', icon: 'chat-circle-dots' },
+    { name: 'Google Workspace', icon: 'google-logo' },
+    { name: 'Slack', icon: 'slack-logo' },
+    { name: 'AnyDesk', icon: 'monitor' },
+    { name: 'Bash', icon: 'terminal-window' },
+    { name: 'Bitdefender', icon: 'shield-check' },
+    { name: 'Acronis', icon: 'hard-drives' },
+    { name: 'Tailscale', icon: 'share-network' },
+    { name: 'n8n', icon: 'robot' },
+    { name: 'PostgreSQL', icon: 'hard-drives' }
+  ];
+  window.portfolioToolset = verifiedTools;
 
   const fallbackIcon = (name) => `<span class="ph-icon icon-fallback" data-icon="${escapeHtml(name)}" aria-hidden="true">•</span>`;
   let icon = fallbackIcon;
@@ -36,25 +58,7 @@
     console.warn('Local Phosphor icons could not be loaded. Using safe fallback icons.', error);
   }
 
-  const verifiedTools = [
-    { name: 'Linux', icon: 'terminal-window' },
-    { name: 'cPanel / WHM', icon: 'browser' },
-    { name: 'WordPress', icon: 'globe-simple' },
-    { name: 'Cloudflare', icon: 'cloud' },
-    { name: 'LiteSpeed', icon: 'lightning' },
-    { name: 'GLPI 11', icon: 'toolbox' },
-    { name: 'UptimeRobot', icon: 'activity' },
-    { name: 'GitHub', icon: 'github-logo' },
-    { name: 'ChatGPT', icon: 'chat-circle-dots' },
-    { name: 'Google Workspace', icon: 'google-logo' },
-    { name: 'Slack', icon: 'slack-logo' },
-    { name: 'AnyDesk', icon: 'monitor' },
-    { name: 'Bash', icon: 'terminal-window' },
-    { name: 'Bitdefender', icon: 'shield-check' },
-    { name: 'Acronis', icon: 'hard-drives' },
-    { name: 'Tailscale', icon: 'share-network' }
-  ];
-  window.portfolioToolset = verifiedTools;
+
 
   const capabilities = [
     { name: 'Linux & hosting administration', icon: 'terminal-window' },
@@ -431,4 +435,5 @@
   }
 
   body.classList.add('js-ready');
+  import(assetUrl('assets/js/portfolio-enhancements.js?v=20261130-v3')).catch(error => console.warn('Optional portfolio enhancements could not be loaded.', error));
 })();

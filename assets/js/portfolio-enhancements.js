@@ -59,7 +59,7 @@
     input.addEventListener('input',render);input.addEventListener('focus',render);
     input.addEventListener('keydown',e=>{
       if(e.key==='Escape'){e.preventDefault();close();return;}
-      if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!matches.length)return;mark((selected+(e.key==='ArrowDown'?1:-1)+matches.length)%matches.length);return;}
+      if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!matches.length)return;mark(selected<0?(e.key==='ArrowDown'?0:matches.length-1):(selected+(e.key==='ArrowDown'?1:-1)+matches.length)%matches.length);return;}
       if(e.key==='Enter'&&input.value.trim()){e.preventDefault();e.stopImmediatePropagation();if(matches.length)location.href=href(matches[Math.max(0,selected)].path);}
     },true);
     document.addEventListener('pointerdown',e=>{if(!wrap.contains(e.target))close();});
@@ -95,7 +95,7 @@
       if(desired.length){
         let current=0;
         const carousel=create('div','pv-showcase-controls');carousel.setAttribute('aria-label','Choose Nexus module');
-        const choices=create('div','pv-module-list');
+        const choices=create('div','pv-module-list');choices.setAttribute('aria-label','Select a screenshot');
         const status=create('div','pv-module-status');status.setAttribute('aria-live','polite');
         const previous=btn('Previous module','←'),next=btn('Next module','→'),expand=btn('Enlarge current screenshot','↗');
         const actions=create('div','pv-module-actions');actions.append(previous,status,next,expand);
@@ -112,7 +112,7 @@
           const src=href(project.screenshots[idx]);image.src=src;image.alt=name+' — redacted Nexus screenshot';
           status.textContent=(current+1)+' / '+desired.length;
           optionButtons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===current)));
-          browser.setAttribute('aria-label','Open '+name+' screenshot; case study link is also available');
+          browser.setAttribute('aria-label','Enlarge '+name+' screenshot');
           if(!reduced.matches&&image.animate)image.animate([{opacity:.45},{opacity:1}],{duration:250,easing:'ease-out'});
           if(dialog.open){large.src=src;large.alt=image.alt;caption.textContent=name;}
         }
@@ -122,8 +122,9 @@
         dialog.addEventListener('close',()=>{if(lastFocus?.isConnected)lastFocus.focus();});
         dialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(current+(e.key==='ArrowLeft'?-1:1));}});
         previous.addEventListener('click',()=>show(current-1));next.addEventListener('click',()=>show(current+1));prevLarge.addEventListener('click',()=>show(current-1));nextLarge.addEventListener('click',()=>show(current+1));expand.addEventListener('click',open);
-        browser.addEventListener('click',e=>{if(dialog.showModal&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey){e.preventDefault();open();}});
-        let startX=null;browser.addEventListener('touchstart',e=>{startX=e.touches[0]?.clientX;},{passive:true});browser.addEventListener('touchend',e=>{if(startX===null)return;const dx=(e.changedTouches[0]?.clientX||startX)-startX;startX=null;if(Math.abs(dx)>55)show(current+(dx<0?1:-1));},{passive:true});
+        browser.addEventListener('click',e=>{if(Date.now()<swipeUntil){e.preventDefault();return;}if(dialog.showModal&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey){e.preventDefault();open();}});
+        let startX=null, swipeUntil=0;browser.addEventListener('touchstart',e=>{startX=e.touches[0]?.clientX;},{passive:true});browser.addEventListener('touchend',e=>{if(startX===null)return;const dx=(e.changedTouches[0]?.clientX||startX)-startX;startX=null;if(Math.abs(dx)>55){swipeUntil=Date.now()+400;show(current+(dx<0?1:-1));}},{passive:true});
+        const view=$('[data-home-project-viewport]',mount);view?.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();e.stopImmediatePropagation();show(current+(e.key==='ArrowLeft'?-1:1));}},true);
         show(0);
       }
     }
@@ -134,7 +135,7 @@
   const upgradeLogos=()=>{
     $$('.tool-chip,.tool-tile').forEach(tile=>{
       const name=tile.querySelector('.tool-chip > span:last-child, strong')?.textContent.trim()||tile.textContent.trim();
-      const slug=brands[name];if(!slug||tile.querySelector('.pv-brand-logo'))return;
+      const slug=Object.hasOwn(brands,name)?brands[name]:null;if(!slug||tile.querySelector('.pv-brand-logo'))return;
       const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('class','pv-brand-logo');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');
       const use=document.createElementNS('http://www.w3.org/2000/svg','use');use.setAttribute('href',href('assets/images/technology-logos.svg')+'#'+slug);svg.append(use);
       const old=$('.ph-icon',tile);if(old)old.replaceWith(svg);
@@ -147,7 +148,7 @@
   const loading=create('div','pv-navigation-progress');loading.setAttribute('aria-hidden','true');body.append(loading);
   document.addEventListener('click',e=>{
     const link=e.target.closest?.('a[href]');if(!link||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.altKey||e.shiftKey||link.target==='_blank'||link.hasAttribute('download'))return;
-    const dest=new URL(link.href,location.href);if(dest.origin===location.origin&&dest.pathname!==location.pathname&&/\/$|\.html$/.test(dest.pathname))loading.classList.add('pv-loading');
+    const dest=new URL(link.href,location.href);if(dest.origin===location.origin&&dest.pathname!==location.pathname&&/\/$|\.html$/.test(dest.pathname)){loading.classList.add('pv-loading');setTimeout(()=>loading.classList.remove('pv-loading'),5000);}
   });
   window.addEventListener('pageshow',()=>loading.classList.remove('pv-loading'));
 })();

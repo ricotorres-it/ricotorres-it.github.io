@@ -30,7 +30,7 @@ html[data-theme="light"] .contact-card .contact-links{margin-top:18px!important}
 html[data-theme="light"] .contact-card>.btn{margin-bottom:0}
 .hero-network .network-tile{pointer-events:all;cursor:default}
 .hero-network .pv-tile-active>g:first-child>rect{fill:#e5eeff;stroke:#3970de;stroke-width:2}
-.hero-network.pv-network-active .network-flow{opacity:1}
+.hero-network.pv-network-active .network-flow{opacity:1;display:block}
 .hero-network .network-flow .pv-path-active{
   opacity:1!important;stroke-dasharray:none!important;stroke-width:3.2;
   animation:none!important;
@@ -124,8 +124,10 @@ html[data-theme="light"][data-appearance="dark"] .expertise-card .expertise-name
 html[data-theme="light"][data-appearance="dark"] .expertise-card .expertise-detail{color:#b8c7db!important}
 html[data-theme="light"][data-appearance="dark"] :is(.contact-links,.stat-note,.pv-experience-details,.sidebar .profile,.sidebar .side-bottom){border-color:#30415c!important}
 html[data-theme="light"][data-appearance="dark"] :is(.project-thumb,.project-detail-preview,.home-projects-showcase__browser,.home-projects-showcase__viewport,.nx-3d-layout,.nx-3d-info,.nx-3d-face,.nx-3d-pick){background:#203149!important;border-color:#3a506e!important;color:#e5efff!important}
-html[data-theme="light"][data-appearance="dark"] :is(.home-projects-showcase__chrome,.project-thumb::after,.project-detail-preview::before){background:#293c57!important;border-color:#405a82!important}
+html[data-theme="light"][data-appearance="dark"] .home-projects-showcase__chrome,html[data-theme="light"][data-appearance="dark"] .project-thumb::after,html[data-theme="light"][data-appearance="dark"] .project-detail-preview::before{background:#293c57!important;border-color:#405a82!important}
 html[data-theme="light"][data-appearance="dark"] :is(.home-projects-showcase__address,.project-nav-title,.project-nav-label,.project-facts span,.nx-3d-eyebrow,.nx-3d-info p){color:#b8c7db!important}
 html[data-theme="light"][data-appearance="dark"] .side-nav a[aria-current="page"]::before{background:#223149!important;color:#dbe8ff!important;border-color:#405a82!important}
 html[data-theme="light"][data-appearance="dark"] .search::placeholder{color:#aebed4}
 @media(max-width:900px){html[data-theme="light"][data-appearance="dark"] .side-nav a[aria-current="page"]{background:#285ed2!important;color:white!important}html[data-theme="light"][data-appearance="dark"] .side-nav a[aria-current="page"] .nav-ico{color:white!important}}
+
+@media(min-width:901px) and (max-width:1100px){html[data-theme="light"] .home-projects-showcase__active{display:grid}}
