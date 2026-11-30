@@ -11,7 +11,7 @@
   <meta name="color-scheme" content="light">
   <link rel="canonical" href="https://ricotorres-it.github.io/">
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/dashboard.css?v=20261129-ai5">
+  <link rel="stylesheet" href="assets/css/dashboard.css?v=20261130-motion2">
   <link rel="stylesheet" href="assets/css/home-tools.css?v=20261129-light1">
   <link rel="stylesheet" href="assets/css/home-projects-showcase.css?v=20261129-light1">
   <link rel="stylesheet" href="assets/css/home-quick-stats.css?v=20261129-light1">
@@ -135,10 +135,10 @@
     /* Continuous desktop hero motion, with a visible pause/resume control. */
     .hero-motion-toggle{display:none}
     @keyframes pv-tile-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
-    @keyframes pv-hero-gradient{0%,100%{background-position:0% 50%,0% 50%}50%{background-position:100% 50%,100% 50%}}
+    @keyframes pv-hero-gradient{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
     @supports selector(:has(*)){
       @media(min-width:901px) and (prefers-reduced-motion:no-preference){
-        html[data-theme="light"] .hero-card{background-size:155% 145%,160% 150%!important;animation:pv-hero-gradient 18s ease-in-out infinite}
+        html[data-theme="light"] .hero-card::before{display:block!important;inset:0;width:auto;height:auto;border:0;border-radius:0;box-shadow:none;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 28% 45%,rgba(124,170,255,.16),transparent 62%);background-size:175% 145%;animation:pv-hero-gradient 18s ease-in-out infinite}
         .hero-network .network-flow path{animation-iteration-count:infinite;animation-duration:2.4s}
         .hero-network .network-nodes circle{animation-iteration-count:infinite;animation-duration:2.4s}
         .hero-network .network-tile{animation:pv-tile-float 4.8s ease-in-out infinite;animation-delay:var(--tile-delay)}
@@ -150,10 +150,20 @@
         .hero-motion-toggle input:checked+.motion-control .motion-pause{display:none}
         .hero-motion-toggle input:checked+.motion-control .motion-play{display:block}
         .hero-motion-toggle input:focus-visible+.motion-control{outline:2px solid #245be8;outline-offset:3px}
-        html[data-theme="light"] .hero-card:has(.hero-motion-toggle input:checked),
+        html[data-theme="light"] .hero-card:has(.hero-motion-toggle input:checked)::before,
         .hero-card:has(.hero-motion-toggle input:checked) .network-flow path,
         .hero-card:has(.hero-motion-toggle input:checked) .network-nodes circle,
         .hero-card:has(.hero-motion-toggle input:checked) .network-tile{animation-play-state:paused!important}
+      }
+    }
+  
+    @media(max-width:900px) and (prefers-reduced-motion:no-preference){
+      @supports (animation-timeline:view()){
+        .expertise-card,.nav-cards>.nav-card,.home-projects-showcase,.contact-card{
+          animation:pv-scroll-reveal linear both;
+          animation-timeline:view();
+          animation-range:entry 0% entry 35%;
+        }
       }
     }
   </style>
