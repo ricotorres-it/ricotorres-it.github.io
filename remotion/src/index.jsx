@@ -45,6 +45,18 @@ const Flow=({scene,p,frame})=>{
   <div style={{position:'absolute',left:54,bottom:100,fontSize:20,color:C.muted}}>Conceptual sequence for explaining the system; not a live environment or confidential topology.</div>
  </AbsoluteFill>
 };
+const Proposal=({scene,p,frame})=><AbsoluteFill style={{opacity:fade(frame,0,14)}}>
+ <div style={{position:'absolute',left:53,top:126,fontSize:18,letterSpacing:1.4,fontWeight:800,color:p.accent}}>{scene.copy}</div>
+ <div style={{position:'absolute',left:52,top:163,fontSize:43,fontWeight:800,letterSpacing:-.8,color:C.text}}>{scene.heading}</div>
+ <div style={{position:'absolute',left:54,right:54,top:250,display:'flex',gap:18}}>
+ {scene.items.map(([title,detail],i)=><div key={title} style={{flex:1,minWidth:0,padding:27,boxSizing:'border-box',height:265,background:C.panel,border:'2px solid '+(frame>=i*24?p.accent:C.border),borderRadius:16}}>
+ <div style={{width:40,height:4,borderRadius:3,background:p.accent,marginBottom:22}}/>
+ <div style={{fontSize:28,fontWeight:800,color:C.text,lineHeight:1.18}}>{title}</div>
+ <div style={{fontSize:23,marginTop:17,lineHeight:1.4,color:C.muted}}>{detail}</div>
+ </div>)}
+ </div>
+ <div style={{position:'absolute',left:54,bottom:100,fontSize:21,color:C.muted}}>Expected benefits only; no automatic remediation or claimed measured savings.</div>
+ </AbsoluteFill>;
 const Demo=({p})=>{
  const frame=useCurrentFrame(), {fps,durationInFrames}=useVideoConfig();const length=5*fps;
  return <AbsoluteFill style={{fontFamily:font,background:`radial-gradient(ellipse at 78% 0%,#233950 0%,${C.bg} 60%)`,color:C.text}}>
@@ -53,7 +65,7 @@ const Demo=({p})=>{
     <div><div style={{fontWeight:800,fontSize:p.title.length>28?28:32,letterSpacing:-.5,lineHeight:1.08}}>{p.title}</div><div style={{fontSize:13,letterSpacing:1.6,color:p.accent,fontWeight:700,marginTop:5}}>{p.category}</div></div>
     <div style={{marginLeft:'auto',fontSize:15,color:C.muted,fontWeight:600}}>RICO TORRES · TECHNICAL PORTFOLIO</div>
   </div>
-  {p.scenes.map((s,i)=><Sequence key={i} from={i*length} durationInFrames={length} premountFor={fps}>{s.kind==='flow'?<SceneFlow scene={s} p={p}/>:<SceneScreen scene={s} p={p}/>}</Sequence>)}
+  {p.scenes.map((s,i)=><Sequence key={i} from={i*length} durationInFrames={length} premountFor={fps}>{s.kind==='flow'?<SceneFlow scene={s} p={p}/>:s.kind==='proposal'?<SceneProposal scene={s} p={p}/>:<SceneScreen scene={s} p={p}/>}</Sequence>)}
   <div style={{position:'absolute',bottom:0,left:0,right:0,height:59,borderTop:`1px solid ${C.border}`,display:'flex',alignItems:'center',padding:'0 44px',gap:10}}>
     {p.scenes.map((s,i)=><div key={i} style={{height:4,flex:1,background:'#354961',borderRadius:4,overflow:'hidden'}}><div style={{height:'100%',width:`${Math.max(0,Math.min(1,(frame-i*length)/length))*100}%`,background:p.accent}}/></div>)}
     <span style={{color:C.faint,fontSize:15,marginLeft:9}}>SILENT PROJECT DEMO</span>
@@ -62,6 +74,7 @@ const Demo=({p})=>{
 };
 const SceneScreen=(props)=><Screen {...props} frame={useCurrentFrame()}/>;
 const SceneFlow=(props)=><Flow {...props} frame={useCurrentFrame()}/>;
+const SceneProposal=(props)=><Proposal {...props} frame={useCurrentFrame()}/>;
 const Infrastructure=()=>{
  const frame=useCurrentFrame(),step=Math.min(4,Math.floor(frame/58)),pulse=interpolate(frame%58,[0,58],[0,1],clamp);
  const nodes=[
