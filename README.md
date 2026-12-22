@@ -1,8 +1,8 @@
 # Rico Torres Portfolio
 
-Static GitHub Pages portfolio for Rico Torres, System Administrator and IT Infrastructure professional.
+Static GitHub Pages portfolio for Rico Torres, System Administrator focused on DevOps and infrastructure automation.
 
-Live site: https://itprimeview.github.io/test/
+Live site: https://ricotorres-it.github.io/
 
 ## Design system
 
@@ -27,7 +27,7 @@ Live site: https://itprimeview.github.io/test/
 - `assets/js/dashboard.js` - local icon loading, navigation, search, centralized content rendering, skills, credentials, experience, and project navigation
 - `assets/js/home-tools.js` - homepage tools marquee using the shared verified toolset
 - `about/` - background, education, and verified learning credentials
-- `projects/` - project library and six clean project case-study routes
+- `projects/` - project library and four current technical project case-study routes
 - `experience/` - professional experience timeline
 - `skills/` - verified work tools, technical capabilities, and technical areas
 - `contact/` - contact information and CV access
@@ -36,12 +36,10 @@ Live site: https://itprimeview.github.io/test/
 
 ## Project routes
 
-- `/projects/glpi-it-operations/`
-- `/projects/employee-hub/`
-- `/projects/infrastructure-automation/`
-- `/projects/domain-manager/`
-- `/projects/monthly-it-check/`
 - `/projects/primeview-nexus/`
+- `/projects/primeview-gauzy/`
+- `/projects/primeview-desktop-timer/`
+- `/projects/primeview-ai-automation/`
 
 Legacy `.html` project URLs remain as lightweight `noindex, follow` redirects so existing links and bookmarks continue to work.
 
@@ -54,3 +52,4 @@ Personal information, work metrics, technologies, tools, and credentials should 
 ## Deployment
 
 GitHub Pages publishes directly from the `main` branch and repository root. No build step, framework, backend, or database is required.
+

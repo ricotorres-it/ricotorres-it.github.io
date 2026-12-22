@@ -23,7 +23,10 @@
     { name: 'WordPress', icon: 'globe-simple' },
     { name: 'Cloudflare', icon: 'cloud' },
     { name: 'LiteSpeed', icon: 'lightning' },
-    { name: 'GLPI 11', icon: 'toolbox' },
+    { name: 'Node.js', icon: 'terminal-window' },
+    { name: 'Electron', icon: 'monitor' },
+    { name: 'PowerShell', icon: 'terminal-window' },
+    { name: 'OpenAI API', icon: 'robot' },
     { name: 'UptimeRobot', icon: 'activity' },
     { name: 'GitHub', icon: 'github-logo' },
     { name: 'ChatGPT', icon: 'chat-circle-dots' },
@@ -68,7 +71,8 @@
     { name: 'Backup & recovery validation', icon: 'hard-drives' },
     { name: 'Availability & health monitoring', icon: 'activity' },
     { name: 'Recurring task automation', icon: 'robot' },
-    { name: 'GLPI asset & ticket workflows', icon: 'toolbox' },
+    { name: 'Git-based builds & release validation', icon: 'github-logo' },
+    { name: 'REST API integrations', icon: 'share-network' },
     { name: 'User provisioning & access', icon: 'user' },
     { name: 'Endpoint checks & security', icon: 'shield-check' },
     { name: 'Incident troubleshooting', icon: 'wrench' },
@@ -437,3 +441,4 @@
   body.classList.add('js-ready');
   import(assetUrl('assets/js/portfolio-enhancements.js?v=20261130-v4')).catch(error => console.warn('Optional portfolio enhancements could not be loaded.', error));
 })();
+

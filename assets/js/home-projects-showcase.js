@@ -36,12 +36,12 @@
     <div class="home-projects-showcase__inner">
       <div class="home-projects-showcase__copy">
         <p class="home-projects-showcase__label"><span class="home-projects-showcase__folder" aria-hidden="true"></span><span>${singleProject ? 'FEATURED PROJECT' : 'PROJECTS'}</span></p>
-        <p class="home-projects-showcase__description">${singleProject ? 'PrimeView Nexus unifies HR, timekeeping, payroll, and IT operations.' : 'Funnels, workflows and apps built to solve real problems.'}</p>
+        <p class="home-projects-showcase__description">${singleProject ? 'Nexus, Gauzy, desktop timer and AI automation.' : 'Production applications, release engineering and automation.'}</p>
         <div class="home-projects-showcase__active" aria-live="polite">
           <strong data-home-project-title></strong>
           <span data-home-project-category></span>
         </div>
-        <a class="home-projects-showcase__link" href="${singleProject ? projectUrl(items[0]) : `${base}projects/`}">${singleProject ? 'Explore Nexus Case Study →' : 'View All Projects →'}</a>
+        <a class="home-projects-showcase__link" href="${base}projects/">View All Projects →</a>
       </div>
       <div class="home-projects-showcase__stage">
         <div class="home-projects-showcase__viewport" data-home-project-viewport tabindex="0" aria-label="${singleProject ? 'PrimeView Nexus screenshot preview. Activate the preview to open the case study.' : 'Continuously scrolling featured project previews. Hover or focus to pause. Use arrow keys to change project.'}">
@@ -185,3 +185,4 @@
     if (frameId) cancelAnimationFrame(frameId);
   }, { once: true });
 })();
+
