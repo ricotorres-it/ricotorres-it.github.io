@@ -11,6 +11,7 @@
     { match: /\/experience$/, icon: 'briefcase', label: 'Experience', fallback: '▣' },
     { match: /\/ai-assisted$/, icon: 'sparkle', label: 'AI', fallback: '✦' },
     { match: /\/skills$/, icon: 'wrench', label: 'Skills', fallback: '⌘' },
+    { match: /\/certifications$/, icon: 'certificate', label: 'Certifications', fallback: '◇' },
     { match: /\/contact$/, icon: 'envelope-simple', label: 'Contact', fallback: '✉' }
   ];
 

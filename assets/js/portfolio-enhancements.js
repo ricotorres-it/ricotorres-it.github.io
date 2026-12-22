@@ -31,8 +31,9 @@
 
   // Search the actual static data and all portfolio routes; no external calls.
   if(top){
-    const pages=[['Home','','Introduction'],['About','about/','Background and credentials'],['Projects','projects/','Case studies'],['Experience','experience/','Professional timeline'],['Skills & Tools','skills/','Technical capabilities'],['AI Engineering','ai-assisted/','AI-assisted engineering'],['Contact','contact/','Contact information'],['Résumé','resume.html','Professional résumé']];
+    const pages=[['Home','','Introduction'],['About','about/','Background and credentials'],['Projects','projects/','Case studies'],['Experience','experience/','Professional timeline'],['Skills & Tools','skills/','Technical capabilities'],['AI Engineering','ai-assisted/','AI-assisted engineering'],['Certifications','certifications/','Professional training and credential verification'],['Contact','contact/','Contact information'],['Résumé','resume.html','Professional résumé']];
     const entries=pages.map(([name,path,description])=>({name,path,description,kind:'Page',key:name+' '+description}));
+    for(const c of data.certifications||[])entries.push({name:c.title,path:'certifications/',description:c.issuer,kind:'Credential',key:[c.title,c.issuer,c.issued].join(' ')});
     for(const p of data.projects||[])entries.push({name:p.title,path:'projects/'+p.slug+'/',description:p.category,kind:'Project',key:[p.title,p.category,p.shortDescription,...(p.technologies||[])].join(' ')});
     for(const s of data.skills||[])entries.push({name:s.title,path:'skills/',description:s.description,kind:'Skill group',key:[s.title,s.description,...(s.items||[])].join(' ')});
     for(const t of window.portfolioToolset||[])entries.push({name:t.name,path:'skills/',description:'Technology and tools',kind:'Tool',key:t.name});

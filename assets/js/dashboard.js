@@ -117,6 +117,7 @@
     experience: 'briefcase',
     'skills & tools': 'wrench',
     'ai engineering': 'sparkle',
+    certifications: 'certificate',
     contact: 'envelope-simple'
   };
   $$('.side-nav a').forEach((link) => {
@@ -209,7 +210,7 @@
 
   const projectCover = (project, compact = false) => {
     if (project.thumbnail) {
-      return `<img src="${base}${escapeHtml(project.thumbnail)}" alt="${escapeHtml(project.title)} project image" loading="lazy" decoding="async" width="720" height="405">`;
+      return `<img src="${base}${escapeHtml(project.thumbnail)}" alt="${escapeHtml(project.title)} actual project screenshot" loading="lazy" decoding="async" width="720" height="405">`;
     }
     return `<div class="project-cover-fallback${compact ? ' project-cover-fallback--compact' : ''}" role="img" aria-label="${escapeHtml(project.title)} project cover"><span class="project-cover-fallback__kicker">PROJECT CASE STUDY</span><strong>${escapeHtml(project.coverTitle || project.title)}</strong><span class="project-cover-fallback__subtitle">${escapeHtml(project.coverSubtitle || project.category)}</span></div>`;
   };
@@ -374,11 +375,10 @@
         const heroSource = project.screenshots?.[0] || project.thumbnail;
         if (heroSource) {
           hero.src = `${base}${heroSource}`;
-          hero.alt = `${project.title} project image`;
+          hero.alt = project.screenshotLabels?.[0] || `${project.title} actual screenshot`;
           hero.decoding = 'async';
           hero.fetchPriority = 'high';
-          hero.width = 960;
-          hero.height = 540;
+          // Keep the existing screenshot's declared dimensions.
         } else {
           hero.outerHTML = projectCover(project);
         }
@@ -439,6 +439,6 @@
   }
 
   body.classList.add('js-ready');
-  import(assetUrl('assets/js/portfolio-enhancements.js?v=20261130-v4')).catch(error => console.warn('Optional portfolio enhancements could not be loaded.', error));
+  import(assetUrl('assets/js/portfolio-enhancements.js?v=20261221-engineering2')).catch(error => console.warn('Optional portfolio enhancements could not be loaded.', error));
 })();
 

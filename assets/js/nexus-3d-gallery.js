@@ -36,8 +36,8 @@
         <img src="${esc(src)}" alt="" loading="lazy" decoding="async"><span>${esc(names[i])}</span></button>`).join('')}
     </div>
     <div class="nx-3d-lightbox" role="dialog" aria-modal="true" aria-label="Nexus screenshot enlarged" hidden>
-      <div class="nx-3d-lightbox-head"><strong data-nx-modal-title></strong><button type="button" data-nx-close aria-label="Close enlarged image"><svg class="pv-ui-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
-      <img data-nx-modal-image alt="">
+      <div class="nx-3d-lightbox-head"><strong data-nx-modal-title></strong><button type="button" data-nx-zoom aria-pressed="false">Zoom in</button><button type="button" data-nx-close aria-label="Close enlarged image"><svg class="pv-ui-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+      <div class="pv-nx-scroll" tabindex="0" aria-label="Screenshot; scroll when zoomed"><img data-nx-modal-image alt=""></div>
     </div>`;
   const cylinder = gallery.querySelector('.nx-3d-cylinder');
   const viewport = gallery.querySelector('.nx-3d-viewport');
@@ -46,6 +46,10 @@
   const dialog = gallery.querySelector('.nx-3d-lightbox');
   const modalImg = gallery.querySelector('[data-nx-modal-image]');
   const closeButton = gallery.querySelector('[data-nx-close]');
+  const zoom = gallery.querySelector('[data-nx-zoom]');
+  const scroll = gallery.querySelector('.pv-nx-scroll');
+  const setZoom = expanded => { scroll.classList.toggle('is-zoomed', expanded); zoom.setAttribute('aria-pressed', String(expanded)); zoom.textContent=expanded?'Fit image':'Zoom in'; scroll.scrollTo(0,0); };
+  zoom.addEventListener('click',()=>setZoom(zoom.getAttribute('aria-pressed')!=='true'));
   let lastFocused = null;
   const normalize = n => (n % images.length + images.length) % images.length;
   const paint = (animate = true) => {
@@ -63,7 +67,7 @@
   };
   const goTo = value => { current = value; paint(); };
   const open = () => {
-    expanded = true;
+    expanded = true; setZoom(false);
     const i = normalize(current);
     lastFocused = document.activeElement;
     modalImg.src = paths[i]; modalImg.alt = names[i] + ' — sensitive details blurred';
@@ -115,7 +119,7 @@
   document.addEventListener('keydown', e => {
     if (!expanded) return;
     if (e.key === 'Escape') close();
-    if (e.key === 'Tab') { e.preventDefault(); closeButton.focus(); }
+    if (e.key === 'Tab') { const controls=[zoom,closeButton,scroll]; const index=controls.indexOf(document.activeElement); e.preventDefault(); controls[(index+(e.shiftKey?-1:1)+controls.length)%controls.length].focus(); }
   });
   paint(false);
 })();

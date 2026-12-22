@@ -13,10 +13,10 @@ window.portfolioData = {
     "currentRole": "Junior System Administrator",
     "company": "PrimeView",
     "location": "San Jose Del Monte, Bulacan, Philippines",
-    "headline": "I maintain reliable production infrastructure, build repeatable deployment workflows, and automate IT operations.",
+    "headline": "System Administrator | DevOps & Infrastructure Automation",
     "summary": "System Administrator experienced in Linux infrastructure, production hosting, DevOps practices, and IT automation. Skilled in Bash and PowerShell, monitoring, incident response, disaster recovery, and Git-based builds and releases. Develops web and Windows desktop applications, REST API integrations, and AI-assisted workflows using n8n and OpenAI.",
     "quote": "Build. Automate. Solve. Repeat.",
-    "avatar": "assets/images/avatar.png",
+    "avatar": "assets/images/avatar-320.webp",
     "cv": "assets/files/Rico_Torres_CV.pdf",
     "specialties": [
       "Linux Infrastructure",
@@ -412,7 +412,48 @@ window.portfolioData = {
         "Recovered 118 source worklogs through reconciliation",
         "Centralized workforce reporting, domain and subscription workflows",
         "Maintained production deployments and role-based workflows"
-      ]
+      ],
+      "diagram": [
+        {
+          "title": "Workforce records",
+          "detail": "Time tracking and workforce data are captured in Nexus."
+        },
+        {
+          "title": "Nexus application",
+          "detail": "PHP and JavaScript application on managed Linux hosting with role-based workflows."
+        },
+        {
+          "title": "Relational data",
+          "detail": "MariaDB / MySQL records support reconciliation, reporting and operations."
+        },
+        {
+          "title": "REST integrations",
+          "detail": "Time Doctor and Teamwork data are synchronized using controlled API workflows."
+        },
+        {
+          "title": "Operational reporting",
+          "detail": "Worklogs, approvals and operational reports support review and follow-up."
+        }
+      ],
+      "validation": [
+        {
+          "title": "Validate source data",
+          "detail": "Review source worklogs, missing records and expected tracked time."
+        },
+        {
+          "title": "Reconcile and synchronize",
+          "detail": "Recover missing entries and validate confirmed records before uploading to Teamwork."
+        },
+        {
+          "title": "Verify results",
+          "detail": "Compare recovered worklogs, tracked hours and reporting totals; investigate discrepancies."
+        },
+        {
+          "title": "Release and monitor",
+          "detail": "Use controlled deployment scripts, manual checks and documented recovery steps."
+        }
+      ],
+      "impact": "118 source worklogs recovered"
     },
     {
       "id": "primeview-gauzy",
@@ -461,7 +502,48 @@ window.portfolioData = {
         "Standalone web application deployed and customized",
         "Resolved timer and time zone issues during QA",
         "Commercial software replacement evaluation remains ongoing"
-      ]
+      ],
+      "diagram": [
+        {
+          "title": "Web application",
+          "detail": "The workforce interface provides task, project and time-tracking workflows."
+        },
+        {
+          "title": "Gauzy API",
+          "detail": "Standalone Node.js application services handle authorized workforce operations."
+        },
+        {
+          "title": "PostgreSQL",
+          "detail": "Persistent data supports task, employee and timer records."
+        },
+        {
+          "title": "Windows timer",
+          "detail": "The desktop application communicates with Gauzy through authorized REST APIs."
+        },
+        {
+          "title": "Administration",
+          "detail": "Role-based access limits employee data visibility and administrative functions."
+        }
+      ],
+      "validation": [
+        {
+          "title": "Deploy standalone services",
+          "detail": "Configure the web and API services independently of Nexus."
+        },
+        {
+          "title": "Validate access",
+          "detail": "Test role boundaries for employees, managers and administrators."
+        },
+        {
+          "title": "Test timer and task flows",
+          "detail": "Troubleshoot timer starts, task visibility, time zones and task assignment."
+        },
+        {
+          "title": "Pilot and review",
+          "detail": "Validate application behavior during QA; replacement evaluation remains ongoing."
+        }
+      ],
+      "impact": "Standalone web application deployed and customized"
     },
     {
       "id": "primeview-desktop-timer",
@@ -512,7 +594,48 @@ window.portfolioData = {
         "Packaged and validated versioned Windows installers",
         "Tested timer behavior, task switching and screenshot controls",
         "Maintained release verification and recovery procedures; further QA ongoing"
-      ]
+      ],
+      "diagram": [
+        {
+          "title": "Versioned source",
+          "detail": "Maintain versioned source and build configuration in Git / GitHub."
+        },
+        {
+          "title": "Scripted Windows build",
+          "detail": "Package the Electron timer using reproducible build steps and release metadata."
+        },
+        {
+          "title": "Installer and verification",
+          "detail": "Produce a versioned Windows installer and check artifact integrity."
+        },
+        {
+          "title": "Employee timer",
+          "detail": "Validate login, task switching, time tracking and screenshot controls."
+        },
+        {
+          "title": "Gauzy REST API",
+          "detail": "Sync authorized timer and task data to the standalone Gauzy application."
+        }
+      ],
+      "validation": [
+        {
+          "title": "Prepare release",
+          "detail": "Review source, build prerequisites and version consistency."
+        },
+        {
+          "title": "Build and package",
+          "detail": "Run the scripted Windows build and generate the installer."
+        },
+        {
+          "title": "QA and verify",
+          "detail": "Test timer behavior and permissions, validate installer and checksum."
+        },
+        {
+          "title": "Recovery readiness",
+          "detail": "Retain verified release artifacts and source backups; document restoration and rollback checks."
+        }
+      ],
+      "impact": "Versioned Windows installers packaged and validated"
     },
     {
       "id": "primeview-ai-automation",
@@ -563,7 +686,48 @@ window.portfolioData = {
         "Developed recurring workflow automation and operational reporting",
         "Integrated and tested AI-assisted workflow processing",
         "Approximately 90% reduction in monthly manual IT inspection effort across infrastructure automation (not an AI-only metric)"
-      ]
+      ],
+      "diagram": [
+        {
+          "title": "Scheduled or API inputs",
+          "detail": "Recurring operational tasks and authorized source data trigger workflows."
+        },
+        {
+          "title": "Self-hosted n8n",
+          "detail": "Workflow nodes collect, validate and transform operational data."
+        },
+        {
+          "title": "Optional AI processing",
+          "detail": "OpenAI-assisted classification or summarization is used where appropriate; not every workflow uses AI."
+        },
+        {
+          "title": "Reporting and notifications",
+          "detail": "Authorized Slack or Google Sheets outputs support reporting and follow-up."
+        },
+        {
+          "title": "Human review",
+          "detail": "Review results and exceptions before decisions or operational changes."
+        }
+      ],
+      "validation": [
+        {
+          "title": "Identify repetitive tasks",
+          "detail": "Identify recurring IT checks, collection and reporting steps suitable for automation."
+        },
+        {
+          "title": "Build and test workflow",
+          "detail": "Connect authorized APIs, scheduled triggers and processing steps; test representative output."
+        },
+        {
+          "title": "Validate AI output",
+          "detail": "Review AI-assisted summaries or classification; retain human oversight of decisions."
+        },
+        {
+          "title": "Monitor and improve",
+          "detail": "Check run results, exceptions and reporting accuracy; adjust the workflow as needed."
+        }
+      ],
+      "impact": "Recurring IT workflows and reporting automated"
     }
   ],
   "contact": {
@@ -576,5 +740,43 @@ window.portfolioData = {
     "github": "https://github.com/ricotorres-it",
     "linkedin": "https://www.linkedin.com/in/rico-torres-73686734b/",
     "email": "mailto:ricordrgz8@gmail.com"
-  }
+  },
+  "expertise": [
+    {
+      "id": "system-administration",
+      "title": "System Administration",
+      "description": "Linux, cPanel / WHM, DNS, SSL/TLS, server migrations and production troubleshooting.",
+      "icon": "server"
+    },
+    {
+      "id": "devops-release",
+      "title": "DevOps & Release Engineering",
+      "description": "Git / GitHub, scripted deployments, versioned builds, packaging, release validation and rollback.",
+      "icon": "code"
+    },
+    {
+      "id": "it-automation",
+      "title": "IT Automation",
+      "description": "Bash, PowerShell, scheduled jobs, REST APIs, recurring checks and operational reporting.",
+      "icon": "workflow"
+    },
+    {
+      "id": "ai-automation",
+      "title": "AI Workflow Automation",
+      "description": "Self-hosted n8n, OpenAI API, AI-assisted processing, reporting and notifications.",
+      "icon": "workflow"
+    },
+    {
+      "id": "security-monitoring",
+      "title": "Security & Monitoring",
+      "description": "Access controls, endpoint protection, server health, service availability and incident troubleshooting.",
+      "icon": "shield-check"
+    },
+    {
+      "id": "backup-recovery",
+      "title": "Backup & Disaster Recovery",
+      "description": "Backblaze, Synology, backup verification, restore procedures and recovery readiness.",
+      "icon": "server"
+    }
+  ]
 };
