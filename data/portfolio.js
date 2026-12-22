@@ -420,9 +420,13 @@ window.portfolioData = {
       "title": "PrimeView Gauzy",
       "shortDescription": "Standalone, self-hosted workforce time tracking, project and task management platform.",
       "fullDescription": "Deploy and customize the open-source Ever Gauzy web application on Linux for employee time tracking, tasks and projects. Evaluate its reliability as a potential commercial software replacement.",
-      "thumbnail": "",
-      "screenshots": [],
-      "screenshotLabels": [],
+      "thumbnail": "assets/images/project-screenshots/gauzy-task-creation.webp",
+      "screenshots": [
+        "assets/images/project-screenshots/gauzy-task-creation.webp"
+      ],
+      "screenshotLabels": [
+        "Gauzy task creation interface from the PrimeView pilot"
+      ],
       "screenshotsAreIllustrative": false,
       "coverTitle": "PRIMEVIEW GAUZY",
       "coverSubtitle": "Self-Hosted Web Application",
@@ -465,9 +469,13 @@ window.portfolioData = {
       "title": "PrimeView Desktop Timer",
       "shortDescription": "Windows time-tracking application with task switching, screenshot permissions, scripted builds and versioned installers.",
       "fullDescription": "Customize an Electron/Node.js Windows desktop timer integrated with Gauzy. Maintain application behavior, manage notifications and permissions, and validate versioned release builds.",
-      "thumbnail": "",
-      "screenshots": [],
-      "screenshotLabels": [],
+      "thumbnail": "assets/images/project-screenshots/desktop-timer-task-view.webp",
+      "screenshots": [
+        "assets/images/project-screenshots/desktop-timer-task-view.webp"
+      ],
+      "screenshotLabels": [
+        "PrimeView Desktop Timer pilot task view with sensitive data redacted"
+      ],
       "screenshotsAreIllustrative": false,
       "coverTitle": "PRIMEVIEW DESKTOP TIMER",
       "coverSubtitle": "Windows Application & Release Engineering",
@@ -512,9 +520,13 @@ window.portfolioData = {
       "title": "PrimeView AI Workflow Automation",
       "shortDescription": "Automated recurring IT operations, scheduled reporting, API integrations and AI-assisted data processing.",
       "fullDescription": "Develop n8n workflows for repetitive IT tasks, operational reporting, data synchronization and notifications. Integrate and test OpenAI-assisted classification and report summarization.",
-      "thumbnail": "",
-      "screenshots": [],
-      "screenshotLabels": [],
+      "thumbnail": "assets/images/project-screenshots/n8n-workflow-list.webp",
+      "screenshots": [
+        "assets/images/project-screenshots/n8n-workflow-list.webp"
+      ],
+      "screenshotLabels": [
+        "Historical n8n workflow list showing speed-test collection and OpenAI connection testing"
+      ],
       "screenshotsAreIllustrative": false,
       "coverTitle": "PRIMEVIEW AI WORKFLOW AUTOMATION",
       "coverSubtitle": "n8n & OpenAI Process Automation",

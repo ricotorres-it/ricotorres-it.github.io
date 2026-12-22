@@ -446,3 +446,24 @@ main[data-project-detail] .nx-real-gallery.nx-showcase{display:block!important;m
 }
 
 :root .project-library article,:root main[data-project-detail] .project-detail-hero{background:#fff!important;border-color:#dbe3ee!important}:root .project-library .body h2,:root main[data-project-detail] .project-detail-copy h1{color:#17263b}:root .project-library .body p{color:#475569!important;font-size:14px!important}:root .project-library .chips span{background:#edf3ff!important;color:#234776!important;font-size:11px!important}:root .project-library .project-card-action{color:#1d4ed8!important;font-size:12px}:root .project-library .status-badge,:root .project-library .category-badge{background:#fff!important;color:#234776!important}:root main[data-project-detail] .project-detail-copy>p{color:#475569}
+
+/* Actual project screenshots: preserve content rather than cropping interfaces. */
+.project-library .project-thumb img[src*="/project-screenshots/"]{
+  object-fit:contain!important;
+  object-position:center!important;
+  background:#f8fafc!important;
+}
+main[data-project-detail] .actual-project-preview a:first-child{display:block}
+main[data-project-detail] .actual-project-preview img{
+  width:100%;height:auto!important;aspect-ratio:auto!important;
+  object-fit:contain!important;object-position:center!important;
+  max-height:520px;background:#ffffff!important;
+}
+main[data-project-detail] .actual-screenshot-caption{
+  margin:10px 5px 3px;
+  color:#334155;
+  font-size:12px;line-height:1.5;
+}
+main[data-project-detail] .actual-screenshot-caption a{
+  color:#1d4ed8;text-decoration:underline;
+}
