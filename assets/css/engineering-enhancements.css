@@ -67,3 +67,17 @@ html[data-appearance="dark"] .pv-featured-copy .pv-impact{color:#a0c4ff}
 .pv-featured-image img{position:absolute;inset:0;max-width:100%;max-height:100%}
 .nx-3d-lightbox .pv-nx-scroll{width:min(95vw,1500px)}
 @media(max-width:540px){.nx-3d-lightbox-head{gap:8px;flex-wrap:wrap}.nx-3d-lightbox-head strong{flex:1 1 100%}.pv-image-toolbar{gap:6px}.pv-image-toolbar button,.pv-image-toolbar a{padding:7px 9px}}
+/* A wider expertise column keeps six compact, readable tiles alongside the hero. */
+@media(min-width:901px){
+  body:has(.pv-featured) .dashboard{grid-template-columns:minmax(0,1.25fr) minmax(365px,.85fr)!important}
+  body:has(.pv-featured) .hero-card{min-height:430px;align-self:stretch}
+  html[data-theme="light"] .expertise-card .expertise-link{min-height:122px;padding:12px;gap:6px}
+  html[data-theme="light"] .hero-copy{max-width:100%}
+  html[data-theme="light"] .hero-copy h2{font-size:clamp(29px,2.6vw,48px)}
+}
+@media(min-width:901px) and (max-width:1150px){
+  body:has(.pv-featured) .dashboard{grid-template-columns:1fr!important}
+  body:has(.pv-featured) .hero-card,body:has(.pv-featured) .expertise-card{grid-column:1/-1}
+  html[data-theme="light"] .expertise-card .expertise-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:540px){html[data-theme="light"] .expertise-card .expertise-link{min-height:125px}}
