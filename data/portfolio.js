@@ -569,11 +569,12 @@ window.portfolioData = {
   "contact": {
     "email": "ricordrgz8@gmail.com",
     "location": "San Jose Del Monte, Bulacan, Philippines",
-    "message": "Open to System Administrator, DevOps, infrastructure operations, production hosting, and IT automation opportunities."
+    "message": "Open to System Administrator, DevOps, infrastructure operations, production hosting, and IT automation opportunities.",
+    "indeedAccountUrl": "https://profile.indeed.com/?hl=en_PH&co=PH&from=gnav-homepage"
   },
   "socials": {
     "github": "https://github.com/ricotorres-it",
-    "linkedin": "",
+    "linkedin": "https://www.linkedin.com/in/rico-torres-73686734b/",
     "email": "mailto:ricordrgz8@gmail.com"
   }
 };
