@@ -1,0 +1,59 @@
+/* Remotion project demonstrations: lightweight, opt-in video. Original screenshots stay intact. */
+.pv-featured-card{display:flex;flex-direction:column}
+.pv-featured-card .pv-featured-link{height:auto;flex:1}
+.pv-watch-demo{display:flex;align-items:center;gap:8px;justify-content:flex-start;padding:11px 14px;border-top:1px solid #dbe3ee;color:#2358b6;font-size:13px;font-weight:750;text-decoration:none}
+.pv-watch-demo:hover,.pv-watch-demo:focus-visible{background:#eaf1ff;text-decoration:underline}
+.pv-watch-time{margin-left:auto;color:#64748b;font-size:12px}
+.pv-demo-card{margin:16px 0;scroll-margin-top:85px;content-visibility:visible!important}
+.pv-demo-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.pv-demo-heading h2{margin-top:0}
+.pv-demo-duration{display:inline-block;background:#eaf1ff;color:#245be8;font-weight:700;font-size:12px;padding:7px 10px;border-radius:8px;white-space:nowrap}
+.pv-demo-media{border:1px solid #364961;border-radius:14px;overflow:hidden;background:#101a2b;max-width:1050px;margin:16px auto 0}
+.pv-demo-video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#101a2b}
+.pv-demo-actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:12px auto;max-width:1050px;color:var(--muted);font-size:12px}
+.pv-demo-actions a{font-size:13px;font-weight:700;color:#245be8}
+.pv-demo-transcript{max-width:1050px;margin:12px auto 0;border:1px solid #dbe3ee;border-radius:10px;overflow:hidden}
+.pv-demo-transcript summary{padding:12px 14px;font-size:14px;font-weight:700;cursor:pointer}
+.pv-demo-transcript ol{padding:0 28px 9px;font-size:14px;line-height:1.6}
+.pv-demo-transcript li{margin:6px 0}
+.pv-flow-controls{display:flex;justify-content:flex-start;margin:8px 0 12px}
+.pv-flow-button{font-size:12px!important}
+.pv-architecture.is-flow-ready li{--flow-index:0}
+.pv-architecture.is-flow-ready li:nth-child(2){--flow-index:1}.pv-architecture.is-flow-ready li:nth-child(3){--flow-index:2}.pv-architecture.is-flow-ready li:nth-child(4){--flow-index:3}.pv-architecture.is-flow-ready li:nth-child(5){--flow-index:4}
+.pv-architecture.is-flow-ready details{animation:pv-flow-stage 7.5s ease-in-out infinite;animation-delay:calc(var(--flow-index)*1.5s);animation-play-state:paused}
+.pv-architecture.is-flow-ready li:not(:last-child)::after{animation:pv-flow-arrow 7.5s ease-in-out infinite;animation-delay:calc(var(--flow-index)*1.5s + .8s);animation-play-state:paused}
+.pv-architecture.is-flow-ready[data-flow-state="playing"] details,.pv-architecture.is-flow-ready[data-flow-state="playing"] li:not(:last-child)::after{animation-play-state:running}
+@keyframes pv-flow-stage{0%,19%,100%{border-color:#dbe3ee;box-shadow:none}8%,12%{border-color:#5e91e7;box-shadow:0 0 0 3px #699cf343}}
+@keyframes pv-flow-arrow{0%,19%,100%{opacity:.6;filter:none}8%,12%{opacity:1;filter:drop-shadow(0 0 5px #5798ff)}}
+html[data-appearance="dark"] .pv-watch-demo{color:#a0c4ff;border-top-color:#40536d}
+html[data-appearance="dark"] .pv-watch-demo:hover,html[data-appearance="dark"] .pv-watch-demo:focus-visible{background:#29436a}
+html[data-appearance="dark"] .pv-watch-time,html[data-appearance="dark"] .pv-demo-actions{color:#b8c7db}
+html[data-appearance="dark"] .pv-demo-duration{background:#29436a;color:#c3daff}
+html[data-appearance="dark"] .pv-demo-actions a{color:#a0c4ff}
+html[data-appearance="dark"] .pv-demo-transcript{border-color:#40536d}
+html[data-appearance="dark"] .pv-architecture.is-flow-ready details{animation-name:pv-flow-stage-dark}
+@keyframes pv-flow-stage-dark{0%,19%,100%{border-color:#40536d;box-shadow:none}8%,12%{border-color:#94baff;box-shadow:0 0 0 3px #699cf343}}
+/* Retain the existing network artwork and pause control; enhance its signal glow, not its layout. */
+@media(min-width:901px) and (prefers-reduced-motion:no-preference){
+ .hero-network .network-flow path{filter:drop-shadow(0 0 3px #6aabf8);animation-timing-function:ease-in-out}
+ .hero-network .network-nodes circle{filter:drop-shadow(0 0 5px #75beff)}
+ .hero-network .network-tile{transition:filter .25s ease}
+ .hero-network .network-tile.pv-tile-active{filter:drop-shadow(0 0 7px #6593e5)}
+ .hero-card:has(.hero-motion-toggle input:checked) .network-flow path,.hero-card:has(.hero-motion-toggle input:checked) .network-nodes circle{filter:none}
+}
+@media(max-width:540px){.pv-demo-heading{gap:5px}.pv-demo-media{margin-top:12px;border-radius:10px}.pv-demo-actions{align-items:flex-start;flex-direction:column}.pv-watch-demo{padding:12px 14px}.pv-flow-controls{margin:8px 0}}
+@media(prefers-reduced-motion:reduce){.pv-architecture.is-flow-ready details,.pv-architecture.is-flow-ready li:not(:last-child)::after{animation:none!important}.pv-demo-card{animation:none!important}}
+.pv-hero-watch{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-size:13px;font-weight:700;text-decoration:none;color:#2358b6;padding:6px 2px}
+.pv-hero-watch:hover{text-decoration:underline}
+.pv-hero-watch .pv-watch-time{margin-left:0}
+html[data-appearance="dark"] .pv-hero-watch{color:#a0c4ff}
+.pv-hero-dialog{margin:auto;width:min(94vw,970px);max-width:94vw;max-height:90vh;overflow:auto;background:#17263b;color:#edf4ff;border:1px solid #40536d;border-radius:16px;padding:16px;box-shadow:0 20px 70px #0008}
+.pv-hero-dialog::backdrop{background:#080e19dc}
+.pv-hero-dialog-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.pv-hero-dialog-top h2{margin:0;font-size:22px;color:#edf4ff}
+.pv-hero-dialog video{display:block;width:100%;max-height:65vh;aspect-ratio:16/9;object-fit:contain;border-radius:10px;background:#101a2b}
+.pv-hero-dialog p{font-size:14px;color:#b8c7db;margin:12px 0}
+.pv-hero-dialog a{font-size:13px;font-weight:700;color:#a0c4ff}
+.pv-hero-dialog .btn{background:#2b405f!important;color:#edf4ff!important;border:1px solid #536f94!important}
+@media(max-width:540px){.pv-hero-dialog{padding:10px}.pv-hero-dialog-top h2{font-size:19px}.pv-hero-watch{margin-top:10px}}
+@media(prefers-reduced-motion:no-preference){.pv-demo-card:target{animation:pv-demo-in .35s ease-out}@keyframes pv-demo-in{from{opacity:.65;transform:translateY(5px)}to{opacity:1;transform:none}}}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "nexus", "slug": "primeview-nexus", "title": "PrimeView Nexus", "category": "WORKFORCE & OPERATIONS", "accent": "#6ca5ff", "duration": 20,
+    "scenes": [
+      {"kind":"screen","image":"01-my-task.webp","label":"Actual screenshot · My Task","heading":"One place for workforce operations","copy":"Internal web application for tasks, timekeeping and business operations.","tags":["PHP","JavaScript","Linux / cPanel"]},
+      {"kind":"screen","image":"02-my-timesheet.webp","label":"Actual screenshot · My Timesheet","heading":"Worklog synchronization","copy":"Reconcile confirmed Time Doctor records and synchronize worklogs with Teamwork.","tags":["REST APIs","Reconciliation","Reporting"]},
+      {"kind":"flow","heading":"Infrastructure & data flow","copy":"Conceptual architecture · simplified for the portfolio","nodes":[["Workforce","Time records"],["Nexus","PHP / JavaScript"],["MariaDB","Operational data"],["REST APIs","Teamwork / Time Doctor"],["Reporting","Review & follow-up"]]},
+      {"kind":"screen","image":"12-it-monitoring-dashboard.webp","label":"Actual screenshot · IT monitoring","heading":"118 source worklogs recovered","copy":"Maintain controlled deployments, monitoring and operational reporting. Ongoing development and validation.","tags":["Production hosting","RBAC","Recovery"]}
+    ]
+  },
+  {
+    "id":"gauzy","slug":"primeview-gauzy","title":"PrimeView Gauzy","category":"STANDALONE WORKFORCE PLATFORM","accent":"#63d5ba","duration":20,
+    "scenes":[
+      {"kind":"screen","image":"gauzy-task-creation.webp","label":"Actual pilot screenshot · Task creation","heading":"Standalone time & task management","copy":"Self-hosted Ever Gauzy, customized for workforce workflows and project tasks.","tags":["Linux","Node.js","PostgreSQL"]},
+      {"kind":"screen","image":"gauzy-task-creation.webp","label":"Actual pilot screenshot · Assignment settings","heading":"Controlled task access","copy":"Configure role-based access, employee privacy and task visibility across the platform.","tags":["RBAC","Privacy","Task management"]},
+      {"kind":"flow","heading":"Gauzy architecture","copy":"Conceptual architecture · independent of Nexus","nodes":[["Web","Task workflows"],["Gauzy API","Authorized operations"],["PostgreSQL","Workforce records"],["Desktop","REST synchronization"],["Admin","Role boundaries"]]},
+      {"kind":"screen","image":"gauzy-task-creation.webp","label":"Actual pilot screenshot · Task creation","heading":"Deployment & pilot QA","copy":"Validate role boundaries, timer starts, task visibility and time-zone handling. Replacement evaluation remains ongoing.","tags":["API testing","Timer QA","Deployment"]}
+    ]
+  },
+  {
+    "id":"desktop-timer","slug":"primeview-desktop-timer","title":"PrimeView Desktop Timer","category":"WINDOWS APPLICATION & RELEASE ENGINEERING","accent":"#a193fa","duration":20,
+    "scenes":[
+      {"kind":"screen","image":"desktop-timer-task-view.webp","label":"Actual pilot screenshot · Task view","heading":"Windows workforce timer","copy":"Electron application for assigned tasks, time tracking and authorized synchronization with Gauzy.","tags":["Electron","Node.js","Gauzy REST API"]},
+      {"kind":"screen","image":"desktop-timer-task-view.webp","label":"Actual pilot screenshot · Employee timer","heading":"Time tracking & permissions","copy":"Validate login, task switching and screenshot controls; customize Remotion-based notifications.","tags":["Task switching","Capture controls","Remotion"]},
+      {"kind":"flow","heading":"Versioned release pipeline","copy":"Conceptual workflow · scripted, verified Windows releases","nodes":[["GitHub","Versioned source"],["Build","PowerShell scripts"],["Installer","Versioned package"],["QA","Checksum & testing"],["Gauzy","Authorized REST API"]]},
+      {"kind":"screen","image":"desktop-timer-task-view.webp","label":"Actual pilot screenshot · Task view","heading":"Release validation & recovery","copy":"Package versioned installers, verify artifact integrity and retain recovery-ready release backups. Further QA ongoing.","tags":["GitHub","Installer QA","Recovery"]}
+    ]
+  },
+  {
+    "id":"ai-automation","slug":"primeview-ai-automation","title":"PrimeView AI Workflow Automation","category":"N8N & AI-ASSISTED IT AUTOMATION","accent":"#ffad84","duration":20,
+    "scenes":[
+      {"kind":"screen","image":"n8n-workflow-list.webp","label":"Actual historical screenshot · n8n workflows","heading":"Automate repetitive IT operations","copy":"Self-hosted n8n workflows for scheduled checks, data collection and reporting.","tags":["n8n","REST APIs","Recurring tasks"]},
+      {"kind":"screen","image":"n8n-workflow-list.webp","label":"Actual historical screenshot · Workflow list","heading":"AI-assisted processing","copy":"Use OpenAI where appropriate to classify data or summarize reports with human review.","tags":["OpenAI API","Data processing","Human review"]},
+      {"kind":"flow","heading":"Automation & reporting flow","copy":"Conceptual workflow · AI is optional, not required for every run","nodes":[["Trigger","Schedule / API"],["n8n","Collect & validate"],["OpenAI","Optional processing"],["Output","Slack / Sheets"],["Review","Human oversight"]]},
+      {"kind":"screen","image":"n8n-workflow-list.webp","label":"Actual historical screenshot · Workflow list","heading":"Repeatable operational reporting","copy":"Develop scheduled workflows, validate outputs and monitor exceptions to reduce repetitive manual effort.","tags":["Notifications","Workflow testing","Reporting"]}
+    ]
+  }
+]

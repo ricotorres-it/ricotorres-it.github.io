@@ -53,3 +53,7 @@ Personal information, work metrics, technologies, tools, and credentials should 
 
 GitHub Pages publishes directly from the `main` branch and repository root. No build step, framework, backend, or database is required.
 
+
+## Portfolio motion demonstrations
+
+The homepage and four project case studies include opt-in Remotion videos using the existing public project screenshots and conceptual architecture. Source and reproducible local rendering instructions are in [remotion/README.md](remotion/README.md). Video files are pre-rendered; the website has no runtime React/Remotion dependency.

@@ -1,0 +1,22 @@
+{
+  "name": "rico-torres-portfolio-remotion",
+  "version": "1.0.0",
+  "description": "Pre-rendered technical project demonstrations using original public screenshots.",
+  "scripts": {
+    "prepare-assets": "node prepare-assets.mjs",
+    "render": "node prepare-assets.mjs && node render.mjs",
+    "studio": "node prepare-assets.mjs && remotion studio src/index.jsx"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "@sparticuz/chromium": "158.0.1",
+    "react": "19.2.5",
+    "react-dom": "19.2.5",
+    "remotion": "4.0.551"
+  },
+  "private": true
+}
