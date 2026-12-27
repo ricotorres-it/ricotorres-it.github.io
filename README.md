@@ -1,59 +1,16 @@
-# Rico Torres Portfolio
+# Rico Torres portfolio
 
-Static GitHub Pages portfolio for Rico Torres, System Administrator focused on DevOps and infrastructure automation.
+Static HTML for GitHub Pages. The root homepage features selected work, technical skills, experience and contact details. The existing project routes, redacted screenshots, opt-in video walkthroughs and printable résumé remain available.
 
-Live site: https://ricotorres-it.github.io/
+## Editing
 
-## Design system
+* Edit shared content in `data/portfolio.js`. Update the homepage copy and page templates in `_portfolio/render.cjs`, icon paths in `_portfolio/icons.json`, and transcripts in `_portfolio/primeview-*.html`. Only publish verified work details and sanitized, approved examples.
+* Run `node _portfolio/render.cjs` with Node.js 18 or newer from the repository root after updating templates or data. The script regenerates the HTML and sitemap using only Node's standard library. Commit the generated files together with your changes. The printable `resume.html` and PDF remain independently maintained.
+* Edit `assets/css/portfolio.css` and `assets/js/portfolio.js` directly for presentation and navigation. The screenshot viewer uses `assets/js/engineering-enhancements.js`. Earlier dashboard styles and scripts are not loaded.
+* Inter and DM Sans are served as local WOFF subsets. The license files are under `assets/fonts/`. Video sources and rendering instructions are in [remotion/README.md](remotion/README.md).
 
-- Zero Black: `#050505`
-- Ghost Green: `#D7FFE0`
-- Local Phosphor Icons package under `assets/vendor/phosphor/`
-- Desktop home is designed as a one-screen dashboard with no vertical scroll
-- Tablet and mobile layouts reflow to normal page scrolling
-- No magnetic/custom cursor effect
-- No visible theme switcher; the portfolio keeps one consistent visual identity
+## Preview and release
 
-## Current architecture
+Serve the repository root locally with `python -m http.server 8000` and open http://localhost:8000/. Check the homepage and case studies at phone and desktop sizes, both themes, the keyboard menu, image zoom, video transcripts, and résumé links.
 
-- `index.html` - one-screen dashboard homepage
-- `data/portfolio.js` - centralized portfolio content source
-- `assets/css/dashboard.css` - ordered CSS bundle entry point
-- `assets/css/dashboard-base.css` - structural base layout
-- `assets/css/polish.css` - shared component and project presentation rules
-- `assets/css/ghost-theme.css` - Zero Black / Ghost Green visual identity
-- `assets/css/final-polish.css` - final desktop, tablet, mobile, accessibility, credentials, projects, and responsive QA rules
-- `assets/css/home-tools.css` - homepage Tools I Work With marquee/dock
-- `assets/js/dashboard.js` - local icon loading, navigation, search, centralized content rendering, skills, credentials, experience, and project navigation
-- `assets/js/home-tools.js` - homepage tools marquee using the shared verified toolset
-- `about/` - background, education, and verified learning credentials
-- `projects/` - project library and four current technical project case-study routes
-- `experience/` - professional experience timeline
-- `skills/` - verified work tools, technical capabilities, and technical areas
-- `contact/` - contact information and CV access
-- `assets/images/` - profile, social-preview, and sanitized project visuals
-- `assets/files/Rico_Torres_CV.pdf` - downloadable CV
-
-## Project routes
-
-- `/projects/primeview-nexus/`
-- `/projects/primeview-gauzy/`
-- `/projects/primeview-desktop-timer/`
-- `/projects/primeview-ai-automation/`
-
-Legacy `.html` project URLs remain as lightweight `noindex, follow` redirects so existing links and bookmarks continue to work.
-
-## Content rules
-
-Most portfolio content should be edited in `data/portfolio.js` rather than duplicated across page templates.
-
-Personal information, work metrics, technologies, tools, and credentials should only be added when they are supported by the existing work history or explicitly verified by Rico. Unknown credential details must not be guessed.
-
-## Deployment
-
-GitHub Pages publishes directly from the `main` branch and repository root. No build step, framework, backend, or database is required.
-
-
-## Portfolio motion demonstrations
-
-The homepage and four project case studies include opt-in Remotion videos using the existing public project screenshots and conceptual architecture. Source and reproducible local rendering instructions are in [remotion/README.md](remotion/README.md). Video files are pre-rendered; the website has no runtime React/Remotion dependency.
+GitHub Pages serves the checked-in HTML from the root of `main`. No on-server build or package installation is required. Keep work on the preview branch until the design is approved for release.

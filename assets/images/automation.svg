@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="175" viewBox="0 0 520 175" fill="none">
+<g stroke="#bcacff" stroke-width="2" stroke-dasharray="5 4">
+<path d="M81 88H148M210 88H240Q258 88 258 68V58Q258 43 276 43H320M240 88Q258 88 258 108V113Q258 130 276 130H320M376 43H395Q411 43 411 60V71Q411 88 428 88H455M376 130H395Q411 130 411 113V106Q411 88 428 88"/>
+</g>
+<g transform="translate(54 88)" color="#54ccff">
+<rect width="60" height="60" x="-30" y="-30" rx="14" fill="#121c36" stroke="#54ccff" stroke-width="1.5"/>
+<g transform="translate(-15 -15)">
+<svg width="30" height="30" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="12" r="9"/>
+<path d="M12 6v6l4 2"/>
+</svg>
+</g>
+</g>
+<g transform="translate(177 88)" color="#ff91ba">
+<rect width="60" height="60" x="-30" y="-30" rx="14" fill="#121c36" stroke="#ff91ba" stroke-width="1.5"/>
+<g transform="translate(-15 -15)">
+<svg width="30" height="30" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="2" y="3" width="7" height="7" rx="2"/>
+<rect x="15" y="14" width="7" height="7" rx="2"/>
+<path d="M5.5 10v5.5a2 2 0 0 0 2 2H15m-3-3 3 3-3 3"/>
+</svg>
+</g>
+</g>
+<g transform="translate(344 43)" color="#81b3ff">
+<rect width="60" height="60" x="-30" y="-30" rx="14" fill="#121c36" stroke="#81b3ff" stroke-width="1.5"/>
+<g transform="translate(-15 -15)">
+<svg width="30" height="30" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="12" cy="5.5" rx="8" ry="3.5"/>
+<path d="M4 5.5v13c0 4.7 16 4.7 16 0v-13M4 12c0 4.7 16 4.7 16 0"/>
+</svg>
+</g>
+</g>
+<g transform="translate(344 130)" color="#c8a2ff">
+<rect width="60" height="60" x="-30" y="-30" rx="14" fill="#121c36" stroke="#c8a2ff" stroke-width="1.5"/>
+<g transform="translate(-15 -15)">
+<svg width="30" height="30" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="m7 6-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/>
+</svg>
+</g>
+</g>
+<g transform="translate(475 88)" color="#5deacc">
+<rect width="60" height="60" x="-30" y="-30" rx="14" fill="#121c36" stroke="#5deacc" stroke-width="1.5"/>
+<g transform="translate(-15 -15)">
+<svg width="30" height="30" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="2" y="4" width="20" height="16" rx="3"/>
+<path d="m3 6 9 7 9-7"/>
+</svg>
+</g>
+</g>
+</svg>

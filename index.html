@@ -1,228 +1,130 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" id="home">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Rico Torres | System Administrator &amp; DevOps</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080f1e">
+  <title>System Administrator &amp; DevOps | Rico Torres</title>
   <meta name="description" content="System Administrator specializing in Linux infrastructure, production hosting, DevOps workflows, Git-based deployments, automation, monitoring, and web and Windows desktop applications.">
-  <meta name="author" content="Rico Torres">
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#f4f7fb">
-  <meta name="color-scheme" content="light">
   <link rel="canonical" href="https://ricotorres-it.github.io/">
-  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/dashboard.css?v=20261130-motion2">
-  <link rel="stylesheet" href="assets/css/home-tools.css?v=20261129-light1">
-  <link rel="stylesheet" href="assets/css/home-projects-showcase.css?v=20261129-light1">
-  <link rel="stylesheet" href="assets/css/home-quick-stats.css?v=20261129-light1">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Rico Torres | System Administrator &amp; DevOps">
-  <meta property="og:description" content="System Administrator specializing in Linux infrastructure, production hosting, DevOps workflows, Git-based deployments, automation, monitoring, and web and Windows desktop applications.">
   <meta property="og:url" content="https://ricotorres-it.github.io/">
+  <meta property="og:title" content="System Administrator &amp; DevOps | Rico Torres">
+  <meta property="og:description" content="System Administrator specializing in Linux infrastructure, production hosting, DevOps workflows, Git-based deployments, automation, monitoring, and web and Windows desktop applications.">
   <meta property="og:image" content="https://ricotorres-it.github.io/assets/images/social-preview.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Rico Torres system administration and infrastructure portfolio">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Rico Torres | System Administrator &amp; DevOps">
+  <meta name="twitter:title" content="System Administrator &amp; DevOps | Rico Torres">
   <meta name="twitter:description" content="System Administrator specializing in Linux infrastructure, production hosting, DevOps workflows, Git-based deployments, automation, monitoring, and web and Windows desktop applications.">
   <meta name="twitter:image" content="https://ricotorres-it.github.io/assets/images/social-preview.png">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Rico Torres","url":"https://ricotorres-it.github.io/","image":"https://ricotorres-it.github.io/assets/images/avatar.png","jobTitle":"System Administrator","email":"mailto:ricordrgz8@gmail.com","address":{"@type":"PostalAddress","addressLocality":"San Jose Del Monte","addressRegion":"Bulacan","addressCountry":"PH"},"sameAs":["https://github.com/ricotorres-it","https://www.linkedin.com/in/rico-torres-73686734b/"],"knowsAbout":["Linux","cPanel/WHM","DevOps","Git","GitHub","Bash","PowerShell","Node.js","Electron","REST APIs","n8n","OpenAI","Monitoring","Backup and Recovery","DNS","SSL/TLS"]}</script>
-<style>
-    .expertise-card .expertise-grid{gap:12px;grid-template-rows:repeat(2,minmax(0,1fr))}
-    html[data-theme="light"] .expertise-card .expertise-link{justify-content:center;align-items:flex-start;gap:7px;min-height:112px;padding:14px;background:#fff;border-color:#e1e9f4;position:relative}
-    .expertise-card .expertise-link .expertise-icon{display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;margin:0 0 3px;padding:0;border-radius:11px;background:#eaf1ff;color:#245be8}
-    .expertise-card .expertise-link .expertise-icon svg{display:block;width:20px;height:20px;margin:0}
-    .expertise-card .expertise-link .expertise-icon.workflow{background:#e8f7f1;color:#08765c}
-    .expertise-card .expertise-link .expertise-icon.shield-check{background:#f1edff;color:#6943bc}
-    .expertise-card .expertise-link .expertise-icon.code{background:#fff1e1;color:#a45b0b}
-    .expertise-card .expertise-link .expertise-name{margin:0;padding:0;color:#17263b;font-weight:800}
-    .expertise-card .expertise-link .expertise-detail{margin:0;padding:0;color:#475569;font-weight:500;overflow-wrap:anywhere}
-    .expertise-card .expertise-link .expertise-arrow{position:absolute;right:12px;top:12px;display:grid;place-items:center;width:24px;height:24px;margin:0;padding:0;border-radius:7px;color:#64748b;background:#f3f6fb}
-    .expertise-card .expertise-link .expertise-arrow svg{display:block;width:16px;height:16px}
-    .expertise-card .expertise-link:hover .expertise-arrow{color:#245be8;background:#eaf1ff}
-    .expertise-card .stat-note{padding-top:10px;border-top:1px solid #e1e9f4}
-    @media(max-width:390px){html[data-theme="light"] .expertise-card .expertise-link{padding:10px;min-height:112px}}
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <script>try{if(localStorage.getItem('rico-theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+  <script defer src="assets/js/portfolio.js"></script>
   
-    /* Homepage finishing touches: no type size changes. */
-    html[data-theme="light"] .hero-card::before{display:none!important}
-    .hero-network{position:absolute;right:20px;top:50%;transform:translateY(-50%);width:30%;height:auto;max-width:340px;pointer-events:none;opacity:.85;z-index:0}
-    html[data-theme="light"] .hero-copy{z-index:2}
-    @media(min-width:1450px){body:has(.tools-dock) .dashboard{max-width:1800px!important;padding:24px 30px!important}html[data-theme="light"] .hero-copy{max-width:66%}}
-    @media(min-width:901px) and (max-width:1449px){.hero-network{opacity:.16;width:36%}}
-    @media(max-width:900px){.hero-network{display:none}}
-    @media(min-width:901px){html[data-theme="light"] .sidebar .profile{padding-bottom:20px;border-bottom:1px solid #e1e9f4}html[data-theme="light"] .sidebar .side-bottom{padding-top:14px;border-top:1px solid #e1e9f4}html[data-theme="light"] .side-nav a[aria-current="page"]{background:#e8efff!important;box-shadow:inset 3px 0 #245be8!important}}
-    html[data-theme="light"] .nav-card .nav-card-icon{flex:0 0 auto;display:grid;place-items:center}
-    html[data-theme="light"] .nav-card>span:nth-child(2){min-width:0}
-    html[data-theme="light"] .contact-links .ph-icon,html[data-theme="light"] .contact-links .contact-job-icon{width:16px;height:16px;flex:0 0 16px;color:#245be8}
-    html[data-theme="light"] .home-projects-showcase[data-single-project="true"]{--project-slide-height:clamp(220px,18vw,310px)}
-    html[data-theme="light"] .home-projects-showcase__inner{padding:20px;gap:18px;grid-template-columns:minmax(180px,.34fr) minmax(0,.66fr)}
-    html[data-theme="light"] .home-projects-showcase__viewport{height:auto;overflow:visible;border:0!important;background:transparent!important}
-    html[data-theme="light"] .home-projects-showcase[data-single-project="true"] .home-projects-showcase__slide{height:auto}
-    html[data-theme="light"] .home-projects-showcase__browser{height:auto;border-radius:12px;overflow:hidden;box-shadow:0 8px 20px #17366a15}
-    html[data-theme="light"] .home-projects-showcase__chrome{height:26px;background:#f0f4fa!important;border-bottom:1px solid #dbe3ee!important}
-    html[data-theme="light"] .home-projects-showcase__dots i{width:7px;height:7px;opacity:1}
-    html[data-theme="light"] .home-projects-showcase__dots i:nth-child(1){background:#e88e8b}
-    html[data-theme="light"] .home-projects-showcase__dots i:nth-child(2){background:#e9bd6b}
-    html[data-theme="light"] .home-projects-showcase__dots i:nth-child(3){background:#78bb98}
-    html[data-theme="light"] .home-projects-showcase[data-single-project="true"] .home-projects-showcase__media{height:auto;line-height:0}
-    html[data-theme="light"] .home-projects-showcase[data-single-project="true"] .home-projects-showcase__media img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;aspect-ratio:auto}
-    @media(max-width:900px){html[data-theme="light"] .home-projects-showcase__inner{grid-template-columns:1fr;padding:18px}html[data-theme="light"] .home-projects-showcase__stage{min-height:0}}
-  
-    /* Home motion: staggered entrances and accessible interactions. */
-    .hero-network .network-flow{opacity:0;pointer-events:none}
-    @keyframes pv-enter{
-      from{opacity:0;transform:translateY(10px)}
-      to{opacity:1;transform:translateY(0)}
-    }
-    @keyframes pv-flow{
-      0%{stroke-dashoffset:100;opacity:0}
-      15%,80%{opacity:1}
-      100%{stroke-dashoffset:0;opacity:0}
-    }
-    @keyframes pv-node-pulse{
-      0%,100%{transform:scale(1);opacity:1}
-      50%{transform:scale(1.55);opacity:.65}
-    }
-    @media(prefers-reduced-motion:no-preference){
-      .hero-copy>.eyebrow,.hero-copy>h2,.hero-copy>.headline,
-      .hero-copy>.specialties,.hero-copy>.hero-actions,
-      .expertise-card,.nav-cards>.nav-card,.home-projects-showcase,.contact-card{
-        animation:pv-enter .52s cubic-bezier(.2,.75,.25,1) backwards;
-      }
-      .hero-copy>h2{animation-delay:70ms}
-      .hero-copy>.headline{animation-delay:130ms}
-      .hero-copy>.specialties{animation-delay:190ms}
-      .hero-copy>.hero-actions{animation-delay:250ms}
-      .expertise-card{animation-delay:100ms}
-      .nav-cards>.nav-card:nth-child(1){animation-delay:160ms}
-      .nav-cards>.nav-card:nth-child(2){animation-delay:210ms}
-      .nav-cards>.nav-card:nth-child(3){animation-delay:260ms}
-      .nav-cards>.nav-card:nth-child(4){animation-delay:310ms}
-      .home-projects-showcase{animation-delay:270ms}
-      .contact-card{animation-delay:320ms}
-      .hero-network .network-flow{opacity:1}
-      .hero-network .network-flow path{
-        stroke-dasharray:9 91;stroke-dashoffset:100;opacity:0;
-        animation:pv-flow 1.35s linear 3;
-      }
-      .hero-network .network-flow path:nth-child(2){animation-delay:.15s}
-      .hero-network .network-flow path:nth-child(3){animation-delay:.3s}
-      .hero-network .network-flow path:nth-child(4){animation-delay:.45s}
-      .hero-network .network-nodes circle{
-        transform-box:fill-box;transform-origin:center;
-        animation:pv-node-pulse 1.35s ease-in-out 3;
-      }
-      .hero-network .network-nodes circle:nth-child(2){animation-delay:.15s}
-      .hero-network .network-nodes circle:nth-child(3){animation-delay:.3s}
-      .hero-network .network-nodes circle:nth-child(4){animation-delay:.45s}
-      .expertise-icon,.expertise-arrow,.nav-card-icon,.nav-card .arrow{
-        transition:transform .23s cubic-bezier(.2,.75,.25,1),background-color .2s,color .2s;
-      }
-      .hero-actions .btn,.contact-card .btn{transition:transform .2s,box-shadow .2s,background-color .2s}
-      .hero-actions .btn:active,.contact-card .btn:active{transform:translateY(1px)}
-    }
-    @media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
-      .expertise-link:hover .expertise-icon,.nav-card:hover .nav-card-icon{transform:translateY(-2px)}
-      .expertise-link:hover .expertise-arrow{transform:translate(2px,-2px)}
-      .nav-card:hover .arrow{transform:translateX(3px)}
-      .hero-actions .btn:hover,.contact-card .btn:hover{transform:translateY(-2px)}
-    }
-    @media(prefers-reduced-motion:reduce){
-      .hero-network .network-flow{display:none}
-    }
-  
-    /* Continuous desktop hero motion, with a visible pause/resume control. */
-    .hero-motion-toggle{display:none}
-    @keyframes pv-tile-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
-    @keyframes pv-hero-gradient{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
-    @supports selector(:has(*)){
-      @media(min-width:901px) and (prefers-reduced-motion:no-preference){
-        html[data-theme="light"] .hero-card::before{display:block!important;inset:0;width:auto;height:auto;border:0;border-radius:0;box-shadow:none;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 28% 45%,rgba(124,170,255,.16),transparent 62%);background-size:175% 145%;animation:pv-hero-gradient 18s ease-in-out infinite}
-        .hero-network .network-flow path{animation-iteration-count:infinite;animation-duration:2.4s}
-        .hero-network .network-nodes circle{animation-iteration-count:infinite;animation-duration:2.4s}
-        .hero-network .network-tile{animation:pv-tile-float 4.8s ease-in-out infinite;animation-delay:var(--tile-delay)}
-        .hero-motion-toggle{display:block;position:absolute;right:12px;top:12px;z-index:4;width:28px;height:28px;cursor:pointer}
-        .hero-motion-toggle input{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:pointer;z-index:1}
-        .motion-control{display:grid;place-items:center;width:100%;height:100%;background:#ffffffd9;border:1px solid #d5e3fa;border-radius:8px;color:#245be8}
-        .motion-control svg{width:14px;height:14px}
-        .motion-control .motion-play{display:none}
-        .hero-motion-toggle input:checked+.motion-control .motion-pause{display:none}
-        .hero-motion-toggle input:checked+.motion-control .motion-play{display:block}
-        .hero-motion-toggle input:focus-visible+.motion-control{outline:2px solid #245be8;outline-offset:3px}
-        html[data-theme="light"] .hero-card:has(.hero-motion-toggle input:checked)::before,
-        .hero-card:has(.hero-motion-toggle input:checked) .network-flow path,
-        .hero-card:has(.hero-motion-toggle input:checked) .network-nodes circle,
-        .hero-card:has(.hero-motion-toggle input:checked) .network-tile{animation-play-state:paused!important}
-      }
-    }
-  
-    @media(max-width:900px) and (prefers-reduced-motion:no-preference){
-      @supports (animation-timeline:view()){
-        .expertise-card,.nav-cards>.nav-card,.home-projects-showcase,.contact-card{
-          animation:pv-scroll-reveal linear both;
-          animation-timeline:view();
-          animation-range:entry 0% entry 35%;
-        }
-      }
-    }
-  </style>
-<link rel="stylesheet" href="assets/css/portfolio-interactive.css?v=20261130-v4"><script>try{document.documentElement.dataset.appearance=localStorage.getItem('pv-portfolio-appearance')==='dark'?'dark':'light'}catch(e){}</script>
-<link rel="stylesheet" href="assets/css/engineering-enhancements.css?v=20261221-engineering3">
-<link rel="stylesheet" href="assets/css/remotion-showcase.css?v=20261222-demo1">
-<link rel="stylesheet" href="assets/css/final-portfolio-polish.css?v=20261222-polish1">
 </head>
-<body data-base="">
-  <a class="skip-link" href="#main-content">Skip to content</a>
-  <div class="app-shell">
-    <aside class="sidebar" id="sidebar">
-      <div class="profile">
-        <img src="assets/images/avatar-320.webp" alt="Portrait of Rico Torres" width="98" height="98" decoding="async" fetchpriority="low">
-        <h1>Rico Torres</h1><p>IT Professional</p><p>System Administrator</p>
-      </div>
-      <nav class="side-nav" aria-label="Portfolio navigation">
-        <a href="./" aria-current="page"><span class="nav-ico" aria-hidden="true">⌂</span>Home</a>
-        <a href="about/"><span class="nav-ico" aria-hidden="true">●</span>About</a>
-        <a href="projects/"><span class="nav-ico" aria-hidden="true">▦</span>Projects</a>
-        <a href="experience/"><span class="nav-ico" aria-hidden="true">▣</span>Experience</a>
-        <a href="skills/"><span class="nav-ico" aria-hidden="true">⌘</span>Skills &amp; Tools</a>
-        <a href="certifications/"><span class="nav-ico" aria-hidden="true">◇</span>Certifications</a><a href="contact/"><span class="nav-ico" aria-hidden="true">✉</span>Contact</a>
-      </nav>
-      <div class="side-bottom"><div class="quote">“Build. Automate.<br>Solve. Repeat.”</div><div class="side-socials" data-socials></div><div class="copyright">© <span data-year></span> Rico Torres<br>System Administration / DevOps</div></div>
-    </aside>
-    <button class="overlay" data-overlay hidden aria-label="Close navigation"></button>
-    <div class="workspace">
-      <header class="topbar">
-        <a class="brand" href="./" aria-label="Rico Torres portfolio home"><span class="brand-mark">RT</span><span class="brand-copy"><strong>RICO TORRES</strong><span>SYSTEMS · DEVOPS · AUTOMATION</span></span></a>
-        <div class="top-actions"><input class="search" data-search type="search" aria-label="Search portfolio" placeholder="Search projects, skills, or more…"><a class="cv-btn" href="resume.html">View Résumé</a></div>
-      </header>
-      <main class="dashboard" id="main-content">
-        <section class="card hero-card" aria-labelledby="home-title"><label class="hero-motion-toggle" title="Pause or resume hero animations"><input type="checkbox" aria-label="Pause hero animations"><span class="motion-control" aria-hidden="true"><svg class="motion-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 5v14M15 5v14"/></svg><svg class="motion-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m9 5 11 7-11 7z"/></svg></span></label><svg class="hero-network" viewBox="0 0 340 310" fill="none" aria-hidden="true" focusable="false"><defs><pattern id="hero-grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9bbaf0" opacity=".4"/></pattern></defs><rect width="340" height="310" rx="24" fill="url(#hero-grid)"/><g stroke="#88a8e5" stroke-width="1.5" stroke-dasharray="5 5"><path d="M170 155H75V64M170 155h95V64M170 155H75v91M170 155h95v91"/></g><g class="network-flow" fill="none" stroke="#3970de" stroke-width="2.5" stroke-linecap="round"><path pathLength="100" d="M170 155H75V64"/><path pathLength="100" d="M170 155H265V64"/><path pathLength="100" d="M170 155H75V246"/><path pathLength="100" d="M170 155H265V246"/></g><g class="network-tile" style="--tile-delay:0s"><g fill="#fff" stroke="#c4d5f4" stroke-width="1.5"><rect x="31" y="24" width="88" height="76" rx="15"/></g><g stroke="#3970de" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="55" y="41" width="40" height="16" rx="4"/><rect x="55" y="65" width="40" height="16" rx="4"/><path d="M62 49h2m-2 24h2"/></g></g><g class="network-tile" style="--tile-delay:-0.65s"><g fill="#fff" stroke="#c4d5f4" stroke-width="1.5"><rect x="221" y="24" width="88" height="76" rx="15"/></g><g stroke="#3970de" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M245 73h40a12 12 0 0 0-2-24 18 18 0 0 0-34 4 10 10 0 0 0-4 20Z"/></g></g><g class="network-tile" style="--tile-delay:-1.3s"><g fill="#fff" stroke="#c4d5f4" stroke-width="1.5"><rect x="31" y="210" width="88" height="76" rx="15"/></g><g stroke="#3970de" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m75 226 17 7v13c0 9-7 16-17 21-10-5-17-12-17-21v-13zM68 246l5 5 10-11"/></g></g><g class="network-tile" style="--tile-delay:-1.9500000000000002s"><g fill="#fff" stroke="#c4d5f4" stroke-width="1.5"><rect x="221" y="210" width="88" height="76" rx="15"/></g><g stroke="#3970de" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m257 234-12 14 12 14m16-28 12 14-12 14m-5-30-6 32"/></g></g><g class="network-tile" style="--tile-delay:-2.6s"><g fill="#fff" stroke="#c4d5f4" stroke-width="1.5"><rect x="119" y="105" width="102" height="100" rx="22" fill="#e5eeff" stroke="#91afea"/></g><g stroke="#3970de" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="143" y="130" width="54" height="40" rx="5"/><path d="M155 179h30m-15-9v9m-16-35 10 7-10 7m17 0h14"/></g></g><g class="network-nodes" fill="#3970de"><circle cx="75" cy="155" r="4"/><circle cx="265" cy="155" r="4"/><circle cx="170" cy="105" r="4"/><circle cx="170" cy="205" r="4"/></g></svg><div class="hero-copy"><p class="eyebrow">RICO TORRES</p><h2 id="home-title">System Administrator <span>DevOps &amp; Infrastructure Automation</span></h2><p class="headline">I manage production Linux infrastructure, deploy web and Windows desktop applications, and automate IT operations to support secure, reliable systems.</p><div class="specialties" data-specialties aria-label="Core specialties"></div><div class="hero-actions"><a class="btn btn-primary" href="projects/">View Technical Projects</a><a class="btn btn-secondary" href="assets/files/Rico_Torres_CV.pdf" download>Download Résumé</a><a class="btn btn-secondary" href="ai-assisted/">AI-Assisted Engineering</a></div><a class="pv-hero-watch" data-pv-hero-demo href="assets/videos/infrastructure-hero.mp4" target="_blank" rel="noopener"><span aria-hidden="true">▶</span> Watch infrastructure overview <span class="pv-watch-time">12s</span></a></div></section>
-        <aside class="card stats-card expertise-card" aria-labelledby="expertise-title"><div class="card-title"><h3 id="expertise-title">Core Expertise</h3></div><div class="stats-grid expertise-grid"><a class="stat stat-link expertise-link" href="skills/#system-administration"><span class="expertise-icon server" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></svg></span><span class="stat-label expertise-name">System Administration</span><span class="stat-label expertise-detail">Linux · cPanel / WHM · DNS &amp; SSL · migrations</span></a><a class="stat stat-link expertise-link" href="skills/#devops-release"><span class="expertise-icon code" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg></span><span class="stat-label expertise-name">DevOps &amp; Release Engineering</span><span class="stat-label expertise-detail">GitHub · scripted releases · QA · rollback</span></a><a class="stat stat-link expertise-link" href="skills/#it-automation"><span class="expertise-icon workflow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="15" width="6" height="6" rx="1"/><path d="M6 9v9h9M9 6h9v9"/></svg></span><span class="stat-label expertise-name">IT Automation</span><span class="stat-label expertise-detail">Bash · PowerShell · scheduled jobs · reports</span></a><a class="stat stat-link expertise-link" href="skills/#ai-automation"><span class="expertise-icon workflow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="15" width="6" height="6" rx="1"/><path d="M6 9v9h9M9 6h9v9"/></svg></span><span class="stat-label expertise-name">AI Workflow Automation</span><span class="stat-label expertise-detail">n8n · OpenAI API · processing · notifications</span></a><a class="stat stat-link expertise-link" href="skills/#security-monitoring"><span class="expertise-icon shield-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6zM8 12l3 3 5-6"/></svg></span><span class="stat-label expertise-name">Security &amp; Monitoring</span><span class="stat-label expertise-detail">RBAC · endpoint protection · monitoring · incidents</span></a><a class="stat stat-link expertise-link" href="skills/#backup-recovery"><span class="expertise-icon server" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></svg></span><span class="stat-label expertise-name">Backup &amp; Disaster Recovery</span><span class="stat-label expertise-detail">Backblaze · Synology · verification · restoration</span></a></div></aside>
-        <nav class="nav-cards" aria-label="Explore portfolio">
-          <a class="card nav-card" href="about/"><span class="nav-card-icon" aria-hidden="true">●</span><span><h3>ABOUT ME</h3><p>Who I am, my background and what drives me.</p></span><span class="arrow" aria-hidden="true">→</span></a>
-          <a class="card nav-card" href="projects/"><span class="nav-card-icon" aria-hidden="true">▦</span><span><h3>PROJECTS</h3><p>Nexus, Gauzy, desktop timer and AI automation.</p></span><span class="arrow" aria-hidden="true">→</span></a>
-          <a class="card nav-card" href="experience/"><span class="nav-card-icon" aria-hidden="true">▣</span><span><h3>EXPERIENCE</h3><p>My professional journey and key roles.</p></span><span class="arrow" aria-hidden="true">→</span></a>
-          <a class="card nav-card" href="skills/"><span class="nav-card-icon" aria-hidden="true">⌘</span><span><h3>SKILLS &amp; TOOLS</h3><p>Technologies and platforms I work with.</p></span><span class="arrow" aria-hidden="true">→</span></a>
-        </nav>
-        <section class="card projects-card home-projects-showcase pv-featured" aria-labelledby="featured-title"><div class="pv-section-head"><h2 id="featured-title">Featured Technical Projects</h2><a href="projects/">All projects →</a></div><div class="pv-featured-grid"><article class="pv-featured-card"><a class="pv-featured-link" href="projects/primeview-nexus/"><div class="pv-featured-image" data-preview-src="assets/videos/nexus.mp4"><img src="nexus-real-screenshots-redacted/12-it-monitoring-dashboard.webp" alt="PrimeView Nexus — actual project screenshot" loading="lazy" decoding="async"></div><div class="pv-featured-copy"><span class="status-badge ongoing">Ongoing</span><h3>PrimeView Nexus</h3><p>Internal workforce and business operations platform with automated worklog synchronization, reporting, and domain and subscription management.</p><p class="pv-impact">118 source worklogs recovered</p><div class="chips"><span>PHP</span><span>JavaScript</span><span>MariaDB / MySQL</span><span>Linux / cPanel</span></div><span class="pv-case-link">View technical case study →</span></div></a><a class="pv-watch-demo" href="projects/primeview-nexus/#project-demo" aria-label="Watch PrimeView Nexus 20-second project demonstration"><span aria-hidden="true">▶</span> Watch demo <span class="pv-watch-time">20s</span></a></article><article class="pv-featured-card"><a class="pv-featured-link" href="projects/primeview-gauzy/"><div class="pv-featured-image" data-preview-src="assets/videos/gauzy.mp4"><img src="assets/images/project-screenshots/gauzy-task-creation.webp" alt="PrimeView Gauzy — actual project screenshot" loading="lazy" decoding="async"></div><div class="pv-featured-copy"><span class="status-badge ongoing">Ongoing</span><h3>PrimeView Gauzy</h3><p>Standalone, self-hosted workforce time tracking, project and task management platform.</p><p class="pv-impact">Standalone web application deployed and customized</p><div class="chips"><span>Linux</span><span>Node.js</span><span>PostgreSQL</span><span>REST APIs</span></div><span class="pv-case-link">View technical case study →</span></div></a><a class="pv-watch-demo" href="projects/primeview-gauzy/#project-demo" aria-label="Watch PrimeView Gauzy 20-second project demonstration"><span aria-hidden="true">▶</span> Watch demo <span class="pv-watch-time">20s</span></a></article><article class="pv-featured-card"><a class="pv-featured-link" href="projects/primeview-desktop-timer/"><div class="pv-featured-image" data-preview-src="assets/videos/desktop-timer.mp4"><img src="assets/images/project-screenshots/desktop-timer-task-view.webp" alt="PrimeView Desktop Timer — actual project screenshot" loading="lazy" decoding="async"></div><div class="pv-featured-copy"><span class="status-badge ongoing">Ongoing</span><h3>PrimeView Desktop Timer</h3><p>Windows time-tracking application with task switching, screenshot permissions, scripted builds and versioned installers.</p><p class="pv-impact">Versioned Windows installers packaged and validated</p><div class="chips"><span>Electron</span><span>Node.js</span><span>JavaScript</span><span>SQLite</span></div><span class="pv-case-link">View technical case study →</span></div></a><a class="pv-watch-demo" href="projects/primeview-desktop-timer/#project-demo" aria-label="Watch PrimeView Desktop Timer 20-second project demonstration"><span aria-hidden="true">▶</span> Watch demo <span class="pv-watch-time">20s</span></a></article><article class="pv-featured-card"><a class="pv-featured-link" href="projects/primeview-ai-automation/"><div class="pv-featured-image" data-preview-src="assets/videos/ai-automation.mp4?v=20261222-proposal1"><img src="assets/images/project-screenshots/n8n-workflow-list.webp" alt="PrimeView AI Workflow Automation — actual project screenshot" loading="lazy" decoding="async"></div><div class="pv-featured-copy"><span class="status-badge ongoing">Ongoing</span><h3>PrimeView AI Workflow Automation</h3><p>Automated recurring IT operations, scheduled reporting, API integrations and AI-assisted data processing.</p><p class="pv-impact">Recurring IT workflows and reporting automated</p><div class="chips"><span>n8n</span><span>OpenAI API</span><span>REST APIs</span><span>Webhooks</span></div><span class="pv-case-link">View technical case study →</span></div></a><a class="pv-watch-demo" href="projects/primeview-ai-automation/#project-demo" aria-label="Watch PrimeView AI Workflow Automation 30-second project demonstration, including a proposed workflow"><span aria-hidden="true">▶</span> Watch demo <span class="pv-watch-time">30s</span></a></article></div></section>
-        <aside class="card contact-card pv-contact"><div class="pv-contact-header"><div><h3>Let’s Work Together</h3><p>Open to System Administrator, DevOps, infrastructure operations, production hosting, and IT automation opportunities.</p><p class="pv-contact-location">San Jose Del Monte, Bulacan, Philippines</p></div><a class="btn btn-primary" href="contact/">Get In Touch</a></div><div class="pv-contact-channels" aria-label="Professional profiles and email"><a href="mailto:ricordrgz8@gmail.com">Email <span>ricordrgz8@gmail.com</span></a><a href="https://www.linkedin.com/in/rico-torres-73686734b/" target="_blank" rel="noopener noreferrer">LinkedIn <span>View profile</span></a><a href="https://github.com/ricotorres-it" target="_blank" rel="noopener noreferrer">GitHub <span>View repositories</span></a><a href="https://profile.indeed.com/?hl=en_PH&amp;co=PH&amp;from=gnav-homepage" target="_blank" rel="noopener noreferrer">Indeed <span>Account profile</span></a><a href="https://v2.onlinejobs.ph/jobseekers/info/5203699" target="_blank" rel="noopener noreferrer">OnlineJobs.ph <span>View profile</span></a></div></aside>
-      </main>
-      <section class="tools-dock" aria-labelledby="tools-dock-title"><div class="tools-dock-label"><span data-tools-label-icon aria-hidden="true"></span><span id="tools-dock-title">Tools I Work With</span></div><div class="tools-marquee" data-tools-marquee></div><a class="tools-dock-link" href="skills/"><span>Full Skills</span><span data-tools-link-icon aria-hidden="true"></span></a></section>
+<body>
+<a class="skip" href="#main-content">Skip to content</a>
+<header class="mast">
+  <div class="wrap header-row">
+    <a href="#home" class="brand"><svg aria-hidden="true" width="43" height="32" viewBox="0 0 54 40"><path fill="#509aff" d="M2 5h18c14 0 15 18 3 20l6 10H18l-7-14h7c6 0 6-8 1-8H2Z"/><path fill="currentColor" d="M29 5h25l-3 8h-8v22h-9V13h-1Z"/><path fill="#509aff" d="M2 17h7v18H2Z"/></svg> Rico Torres</a>
+    <nav id="menu" aria-label="Main">
+      <a href="#home" aria-current="page">Home</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="controls">
+      <button id="theme" aria-label="Switch to light mode" hidden><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.7 14.5a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg></button>
+      <a class="btn" href="resume.html"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Résumé</a>
+      <button id="toggle" aria-controls="menu" aria-expanded="false" aria-label="Menu" hidden><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
     </div>
   </div>
-  <script src="data/portfolio.js?v=20261221-engineering2"></script>
-  <script src="assets/js/dashboard.js?v=20261221-engineering2"></script>
-  <script src="assets/js/mobile-nav-icons.js?v=20261221-engineering2"></script>
-  <script src="assets/js/home-tools.js?v=20261130-v3"></script>
-<dialog class="pv-hero-dialog" id="pv-hero-video-dialog" aria-labelledby="pv-hero-video-title">
-<div class="pv-hero-dialog-top"><h2 id="pv-hero-video-title">Infrastructure overview</h2><button class="btn btn-secondary" type="button" data-pv-hero-close>Close</button></div>
-<video controls playsinline preload="none" poster="assets/videos/infrastructure-hero-poster.webp" aria-label="Silent conceptual infrastructure overview with on-screen text"><source src="assets/videos/infrastructure-hero.mp4" type="video/mp4">Video playback is not supported.</video>
-<p>Conceptual overview: Linux hosting, Git-based releases, IT operations, security and monitoring, and backup and recovery.</p>
-<a href="assets/videos/infrastructure-hero.mp4" download>Download demo (MP4)</a>
-</dialog>
-<script src="assets/js/remotion-showcase.js?v=20261222-demo1" defer></script>
-<script src="assets/js/final-portfolio-polish.js?v=20261222-polish1" defer></script>
+</header>
+<main class="wrap homepage" id="main-content">
+
+<section class="hero">
+  <div class="intro"><img src="assets/images/avatar-320.webp" alt="Rico Torres" width="56" height="56"> Rico Torres</div>
+  <h1>System Administrator <span>DevOps &amp; Infrastructure Automation</span></h1>
+  <p>I manage production Linux infrastructure, deploy web and Windows desktop applications, and automate IT operations to support secure, reliable systems.</p>
+  <div class="actions">
+    <a class="btn primary" href="#work">Explore my work <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+    <a class="btn" href="#contact"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg> Get in touch</a>
+  </div>
+  <div class="meta"><span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg> San Jose Del Monte, Bulacan, Philippines</span></div>
+  <img class="visual" src="assets/images/infrastructure.svg" width="740" height="620" alt="" fetchpriority="high">
+</section>
+<section id="work" class="block">
+  <div class="between"><h2>Selected work</h2><a class="link" href="projects/">View all projects <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+  <a class="feature" href="projects/primeview-nexus/">
+    <div class="feature-copy">
+      <div class="mono">Web Application &amp; API Integration · Ongoing</div>
+      <h3>PrimeView Nexus</h3>
+      <p>Internal workforce and business operations platform with automated worklog synchronization, reporting, and domain and subscription management.</p>
+      <strong class="impact">118 source worklogs recovered</strong>
+      <div class="tags"><span>PHP</span><span>JavaScript</span><span>MariaDB / MySQL</span><span>Linux / cPanel</span></div>
+      <span class="link">Read case study <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+    </div>
+    <div class="screen"><div class="frame">
+      <div class="bar"><i></i><i></i><i></i></div>
+      <img src="nexus-real-screenshots-redacted/04-timekeeping-dashboard.webp" alt="Redacted Nexus timekeeping dashboard" width="1920" height="1133">
+    </div></div>
+  </a>
+  <div class="pair selected">
+    <a class="card" href="projects/primeview-gauzy/">
+        <div class="art gauzy"><img src="assets/images/project-screenshots/gauzy-task-creation.webp" loading="lazy" alt=""></div>
+        <div class="copy"><div class="mono">Ongoing</div>
+          <h3>PrimeView Gauzy <span class="circle"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></h3>
+          <p>Standalone, self-hosted workforce time tracking, project and task management platform.</p>
+          <strong class="impact">Standalone web application deployed and customized</strong>
+        </div>
+      </a>
+    <a class="card" href="projects/primeview-desktop-timer/">
+        <div class="art timer"><img src="assets/images/project-screenshots/desktop-timer-task-view.webp" loading="lazy" alt=""></div>
+        <div class="copy"><div class="mono">Ongoing</div>
+          <h3>PrimeView Desktop Timer <span class="circle"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></h3>
+          <p>Windows time-tracking application with task switching, screenshot permissions, scripted builds and versioned installers.</p>
+          <strong class="impact">Versioned Windows installers packaged and validated</strong>
+        </div>
+      </a>
+    <a class="card" href="projects/primeview-ai-automation/">
+        <div class="art flow"><img src="assets/images/automation.svg" loading="lazy" alt=""></div>
+        <div class="copy"><div class="mono">Ongoing</div>
+          <h3>PrimeView AI Workflow Automation <span class="circle"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></h3>
+          <p>Automated recurring IT operations, scheduled reporting, API integrations and AI-assisted data processing.</p>
+          <strong class="impact">Recurring IT workflows and reporting automated</strong>
+        </div>
+      </a>
+  </div>
+</section>
+<section class="block" id="skills">
+  <div class="between"><h2>Technical expertise</h2><a class="link" href="skills/">All skills &amp; tools <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+  <div class="expertise"><div><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h.5M6 17.5h.5"/></svg><h3>System Administration</h3><p>Linux, cPanel / WHM, DNS, SSL/TLS, server migrations and production troubleshooting.</p></div>
+    <div><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 5 7 7-7 7m9 0h7"/></svg><h3>DevOps &amp; Release Engineering</h3><p>Git / GitHub, scripted deployments, versioned builds, packaging, release validation and rollback.</p></div>
+    <div><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="7" height="7" rx="2"/><rect x="15" y="14" width="7" height="7" rx="2"/><path d="M5.5 10v5.5a2 2 0 0 0 2 2H15m-3-3 3 3-3 3"/></svg><h3>IT Automation</h3><p>Bash, PowerShell, scheduled jobs, REST APIs, recurring checks and operational reporting.</p></div>
+    <div><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M6 8v8m12-8c0 7-12 2-12 8"/></svg><h3>AI Workflow Automation</h3><p>Self-hosted n8n, OpenAI API, AI-assisted processing, reporting and notifications.</p></div>
+    <div><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 8 3v6c0 5-4 9-8 11-4-2-8-6-8-11V5Z"/><path d="m8.7 11.8 2.4 2.4 4.7-5"/></svg><h3>Security &amp; Monitoring</h3><p>Access controls, endpoint protection, server health, service availability and incident troubleshooting.</p></div>
+    <div><svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3.5"/><path d="M4 5.5v13c0 4.7 16 4.7 16 0v-13M4 12c0 4.7 16 4.7 16 0"/></svg><h3>Backup &amp; Disaster Recovery</h3><p>Backblaze, Synology, backup verification, restore procedures and recovery readiness.</p></div></div>
+</section>
+<section class="block split" id="about">
+  <div><h2>About me</h2>
+    <p>System Administrator experienced in Linux infrastructure, production hosting, DevOps practices, and IT automation. Skilled in Bash and PowerShell, monitoring, incident response, disaster recovery, and Git-based builds and releases. Develops web and Windows desktop applications, REST API integrations, and AI-assisted workflows using n8n and OpenAI.</p>
+    <a class="link" href="about/#education">Education &amp; credentials <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+  </div>
+  <div id="experience" aria-label="Professional experience" role="region">
+    <a class="job" href="experience/#role-0"><span class="year">Jul 2025 - Present</span><div><h3>Junior System Administrator</h3><p>PrimeView</p></div></a>
+    <a class="job" href="experience/#role-1"><span class="year">Sep 2024 - Feb 2025</span><div><h3>Technical Support Specialist (Tier 1)</h3><p>Civicom Pacific Corporation</p></div></a>
+    <a class="job" href="experience/#role-2"><span class="year">Apr 2024 - Jun 2024</span><div><h3>Data Management Specialist</h3><p>Civicom Pacific Corporation</p></div></a>
+    <a class="job" href="experience/#role-3"><span class="year">Aug 2021 - Jan 2023</span><div><h3>Data Entry Operator</h3><p>Metro Mandaue Service Corporation</p></div></a>
+  </div>
+</section>
+<section id="contact" class="contact"><div><h2>Let’s Work Together</h2><p>Open to System Administrator, DevOps, infrastructure operations, production hosting, and IT automation opportunities.</p></div><div class="networks">
+  <a class="link" href="mailto:ricordrgz8@gmail.com"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg> ricordrgz8@gmail.com</a>
+  <a href="https://github.com/ricotorres-it"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21v-3c-5 1.6-5-2.5-7-3m13 6v-3.9c0-1.1-.3-1.7-.9-2.2 3-.3 6.2-1.4 6.2-6.4 0-1.4-.5-2.6-1.4-3.5.1-.4.6-1.7-.1-3.5 0 0-1.1-.4-3.7 1.3a13 13 0 0 0-6.3 0C6 1.1 5 1.5 5 1.5c-.7 1.8-.2 3.1-.1 3.5A5 5 0 0 0 3.5 8.5c0 5 3 6.1 6.2 6.4-.5.5-.8 1.1-.8 2.2"/></svg> GitHub</a>
+  <a href="https://www.linkedin.com/in/rico-torres-73686734b/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7.5 10.5v6.8m0-10v.1m4 3.1v6.8m0-3.8c0-4 5.5-4 5.5 0v3.8"/></svg> LinkedIn</a>
+</div></section>
+</main>
+<footer class="wrap"><span>© 2026 Rico Torres</span><a href="#home">Back to top <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V4M5 11l7-7 7 7"/></svg></a></footer>
 </body>
 </html>
-
