@@ -7,7 +7,7 @@
   function syncTheme() {
     const light = root.dataset.theme === 'light';
     theme.setAttribute('aria-label', light ? 'Switch to dark mode' : 'Switch to light mode');
-    document.querySelector('meta[name=theme-color]').content = light ? '#f8faff' : '#080f1e';
+    document.querySelector('meta[name=theme-color]').content = light ? '#f5f9fa' : '#080f19';
   }
   theme.hidden = false;
   syncTheme();
@@ -42,27 +42,4 @@
     if (!event.target.closest('.mast')) setMenu(false);
   });
   mobile.addEventListener('change', () => setMenu(false));
-
-  if (!document.querySelector('.homepage')) return;
-  const links = [...menu.querySelectorAll('a')];
-  function markCurrent() {
-    let current = links[0];
-    for (const a of links.slice(1)) {
-      const section = document.querySelector(a.hash);
-      if (section.getBoundingClientRect().top <= 140) current = a;
-    }
-    if (window.scrollY + window.innerHeight >= root.scrollHeight - 2) current = links.at(-1);
-    if (location.hash && location.hash !== '#home') {
-      const target = links.find(a => a.hash === location.hash);
-      const top = target && document.querySelector(target.hash).getBoundingClientRect().top;
-      if (target && ((top >= 70 && top <= 145) || (top > 0 && current === links.at(-1)))) current = target;
-    }
-    for (const a of links) {
-      if (a === current) a.setAttribute('aria-current','location');
-      else a.removeAttribute('aria-current');
-    }
-  }
-  window.addEventListener('scroll', markCurrent, {passive:true});
-  window.addEventListener('hashchange', markCurrent);
-  markCurrent();
 })();

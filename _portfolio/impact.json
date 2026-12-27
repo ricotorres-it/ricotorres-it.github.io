@@ -1,0 +1,72 @@
+[
+  {
+    "id": "it-automation", "icon": "terminal", "category": "Time savings",
+    "title": "Reduced manual IT inspection work by about 90%",
+    "summary": "I automated recurring checks, backup verification and reports. That freed up time for troubleshooting and development.",
+    "detail": "The estimate covers monthly manual IT inspection effort across infrastructure automation. I used Bash, PowerShell and scheduled workflows to collect results for review.",
+    "links": {"IT automation": "projects/primeview-ai-automation/"}
+  },
+  {
+    "id": "operations", "icon": "workflow", "category": "Business operations",
+    "title": "Brought employee services into one place",
+    "summary": "I built and improved internal tools so staff and managers could manage attendance, time records, leave, overtime requests and payslips together.",
+    "detail": "I connected employee and administrator workflows with reporting and IT monitoring. Each person sees the information their role allows.",
+    "links": {"PrimeView Nexus": "projects/primeview-nexus/"}
+  },
+  {
+    "id": "timekeeping", "icon": "clock", "category": "Accurate records",
+    "title": "Recovered 118 missing time entries",
+    "summary": "I automated transfers between time tracking and project management tools. More complete records help managers review hours for projects, payroll and billing.",
+    "detail": "I matched Time Doctor records against Teamwork, recovered missing entries and compared the recorded hours with report totals.",
+    "links": {"Timekeeping in Nexus": "projects/primeview-nexus/"}
+  },
+  {
+    "id": "recovery", "icon": "database", "category": "Business continuity",
+    "title": "Protected company and client data",
+    "summary": "I maintained backups and recovery procedures for business files, websites and employee records so teams had a way to recover from a failure or accidental deletion.",
+    "detail": "I checked Synology backups, reviewed Backblaze storage and backup reports, and backed up websites and cloud recordings.",
+    "links": {"Backup and recovery skills": "skills/#backup-recovery"}
+  },
+  {
+    "id": "reliability", "icon": "server", "category": "Service reliability",
+    "title": "Kept business servers and websites running",
+    "summary": "I maintained the systems behind company applications and client websites, monitored availability and investigated outages and performance issues.",
+    "detail": "I managed Linux hosting, server migrations, DNS records and SSL certificates. I also investigated website errors and tested changes on development sites.",
+    "links": {"Infrastructure experience": "experience/#role-0"}
+  },
+  {
+    "id": "software", "icon": "code", "category": "Potential cost savings",
+    "title": "Tested an in-house alternative to paid software",
+    "summary": "I set up a company-hosted platform and customized a Windows timer so the team could evaluate an alternative to recurring time-tracking subscriptions.",
+    "detail": "I adapted open-source Ever Gauzy, checked employee permissions and tested the timer, task switching and Windows installers. The evaluation explored potential savings.",
+    "links": {"PrimeView Gauzy": "projects/primeview-gauzy/", "Desktop Timer": "projects/primeview-desktop-timer/"}
+  },
+  {
+    "id": "privacy", "icon": "shield", "category": "Security and privacy",
+    "title": "Strengthened protection for employee and company data",
+    "summary": "I restricted access to sensitive records, reviewed security alerts and updated account access when employees left.",
+    "detail": "I configured role-based permissions for employee records and screenshots, reviewed endpoint protection reports and audited website plugins.",
+    "links": {"Access controls in Gauzy": "projects/primeview-gauzy/"}
+  },
+  {
+    "id": "ai-workflows", "icon": "branch", "category": "Team productivity",
+    "title": "Automated reporting with AI assistance",
+    "summary": "I connected business tools to collect updates, prepare reports and send notifications. I tested AI summaries to help staff review information more quickly.",
+    "detail": "I built scheduled workflows in n8n and integrated OpenAI for classification and summaries. People review the results and make the final decisions.",
+    "links": {"Workflow automation": "projects/primeview-ai-automation/", "How I use AI": "ai-assisted/"}
+  },
+  {
+    "id": "assets", "icon": "cloud", "category": "Expense visibility",
+    "title": "Made assets and recurring costs easier to track",
+    "summary": "I centralized software assignments, equipment records, subscriptions and domain renewals so managers could see what was in use and what needed renewal.",
+    "detail": "I developed subscription and domain tracking in Nexus alongside its inventory and software assignment views. Staff can review upcoming renewals and current allocations together.",
+    "links": {"Nexus screenshots": "projects/primeview-nexus/#nx-real-screenshots-title"}
+  },
+  {
+    "id": "support", "icon": "mail", "category": "Employee support",
+    "title": "Helped employees get back to work",
+    "summary": "I provided remote support for device, account and connectivity issues. I also created IT guides and training materials for recurring questions.",
+    "detail": "I performed preventive device checks, monitored remote connectivity, troubleshot email and communication tools, and contributed training materials to LearnDash.",
+    "links": {"Support experience": "experience/"}
+  }
+]

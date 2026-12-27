@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080f1e">
+  <meta name="theme-color" content="#080f19">
   <title>PrimeView Nexus Case Study | Rico Torres</title>
   <meta name="description" content="Internal workforce and business operations platform with automated worklog synchronization, reporting, and domain and subscription management.">
   <link rel="canonical" href="https://ricotorres-it.github.io/projects/primeview-nexus/">
@@ -19,21 +19,23 @@
   
   <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
   <script>try{if(localStorage.getItem('rico-theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
-  <link rel="stylesheet" href="../../assets/css/portfolio.css">
-  <script defer src="../../assets/js/portfolio.js"></script>
+  <link rel="stylesheet" href="../../assets/css/portfolio.css?v=3">
+  <script defer src="../../assets/js/portfolio.js?v=3"></script>
   <script defer src="../../assets/js/engineering-enhancements.js"></script>
 </head>
 <body>
 <a class="skip" href="#main-content">Skip to content</a>
 <header class="mast">
   <div class="wrap header-row">
-    <a href="../../" class="brand"><svg aria-hidden="true" width="43" height="32" viewBox="0 0 54 40"><path fill="#509aff" d="M2 5h18c14 0 15 18 3 20l6 10H18l-7-14h7c6 0 6-8 1-8H2Z"/><path fill="currentColor" d="M29 5h25l-3 8h-8v22h-9V13h-1Z"/><path fill="#509aff" d="M2 17h7v18H2Z"/></svg> Rico Torres</a>
+    <a href="../../" class="brand"><img src="../../assets/images/favicon.svg" width="36" height="36" alt=""> Rico Torres</a>
     <nav id="menu" aria-label="Main">
       <a href="../../">Home</a>
-      <a href="../../#work" aria-current="page">Work</a>
-      <a href="../../#experience">Experience</a>
-      <a href="../../#about">About</a>
-      <a href="../../#contact">Contact</a>
+      <a href="../../impact/">Impact</a>
+      <a href="../../projects/" aria-current="page">Projects</a>
+      <a href="../../skills/">Skills</a>
+      <a href="../../experience/">Experience</a>
+      <a href="../../about/">About</a>
+      <a href="../../contact/">Contact</a>
     </nav>
     <div class="controls">
       <button id="theme" aria-label="Switch to light mode" hidden><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.7 14.5a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg></button>
@@ -47,8 +49,7 @@
 <section class="detail-hero case-head">
   <div>
     <div class="mono">Web Application &amp; API Integration · Completed</div>
-    <h1>PrimeView Nexus</h1><p>An internal workforce and business operations web application. I maintain production deployments, role-based access, reporting and REST API integrations, including Time Doctor and Teamwork worklog reconciliation.</p>
-    <div class="tags"><span>PHP</span><span>JavaScript</span><span>MariaDB / MySQL</span><span>Linux / cPanel</span><span>RBAC</span><span>n8n</span></div>
+    <h1>PrimeView Nexus</h1><p>I connected time tracking, reporting and subscription management so teams could review records in one place.</p>
     <div class="actions"><a class="btn primary" href="#project-demo">Watch demo</a><a class="link" href="../">All projects <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
   </div>
   <a href="../../nexus-real-screenshots-redacted/04-timekeeping-dashboard.webp" data-pv-screenshot><img src="../../nexus-real-screenshots-redacted/04-timekeeping-dashboard.webp" alt="Timekeeping Dashboard" loading="lazy"></a>
@@ -64,10 +65,12 @@
   <div class="pv-demo-actions"><span>Actual screenshots · Conceptual diagrams · No autoplay</span><a href="../../assets/videos/nexus.mp4" download>Download demo (MP4)</a></div>
   <details id="pv-demo-transcript" class="pv-demo-transcript"><summary>Read walkthrough transcript</summary><ol><li><strong>One place for workforce operations</strong>: Internal web application for tasks, timekeeping and business operations.</li><li><strong>Worklog synchronization</strong>: Reconcile confirmed Time Doctor records and synchronize worklogs with Teamwork.</li><li><strong>Infrastructure &amp; data flow</strong>: Conceptual architecture · simplified for the portfolio</li><li><strong>118 source worklogs recovered</strong>: Maintain controlled deployments, monitoring and operational reporting. Development and validation were underway at the time of recording.</li></ol></details>
 </section>
-<section class="detail-card"><h2>What I implemented</h2><ul><li>Develop and maintain an internal workforce and business operations web application; manage production deployments, role-based access, and troubleshooting.</li><li>Integrate Teamwork and Time Doctor APIs for automated worklog synchronization and reconciliation; recovered 118 source worklogs.</li><li>Develop reporting automation and domain renewal and software subscription management functionality.</li></ul>
+<details class="technical"><summary>Technical details</summary>
+<section class="detail-card"><h2>What I implemented</h2><p>An internal workforce and business operations web application. I maintain production deployments, role-based access, reporting and REST API integrations, including Time Doctor and Teamwork worklog reconciliation.</p><div class="tags"><span>PHP</span><span>JavaScript</span><span>MariaDB / MySQL</span><span>Linux / cPanel</span><span>RBAC</span><span>n8n</span></div><ul><li>Develop and maintain an internal workforce and business operations web application; manage production deployments, role-based access, and troubleshooting.</li><li>Integrate Teamwork and Time Doctor APIs for automated worklog synchronization and reconciliation; recovered 118 source worklogs.</li><li>Develop reporting automation and domain renewal and software subscription management functionality.</li></ul>
   <details><summary>Key features</summary><ul><li>Role-based employee and IT workspaces</li><li>Workforce timekeeping and task reporting</li><li>Time Doctor and Teamwork worklog synchronization and reconciliation</li><li>Domain renewal and software subscription management</li><li>Centralized infrastructure monitoring and operational reports</li></ul></details></section>
 <section class="detail-card"><h2>Architecture</h2><p>PHP and JavaScript application on Linux/cPanel with MariaDB/MySQL storage, authenticated sessions, permission-based modules and restricted external REST API integrations.</p>
   <h3>Conceptual workflow</h3>
+  <ol class="pipeline"><li>Workforce records</li><li>Nexus application</li><li>Relational data</li><li>REST integrations</li><li>Operational reporting</li></ol>
   <details><summary>Workforce records</summary><p>Time tracking and workforce data are captured in Nexus.</p></details>
   <details><summary>Nexus application</summary><p>PHP and JavaScript application on managed Linux hosting with role-based workflows.</p></details>
   <details><summary>Relational data</summary><p>MariaDB / MySQL records support reconciliation, reporting and operations.</p></details>
@@ -85,6 +88,7 @@
   <li><strong>Release and monitor</strong><p>Use controlled deployment scripts, manual checks and documented recovery steps.</p></li></ol>
   <a class="link" href="../../ai-assisted/#case-studies">My responsibilities and AI assistance <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
 </section>
+</details>
 <section id="nx-real-screenshots-title" class="gallery">
   <h2>Nexus screenshots</h2><p>Select a redacted screenshot to enlarge it.</p>
   <div><figure><a href="../../nexus-real-screenshots-redacted/01-my-task.webp" data-pv-screenshot><img src="../../nexus-real-screenshots-redacted/01-my-task.webp" alt="My Task" loading="lazy"></a><figcaption>My Task</figcaption></figure>
@@ -109,6 +113,6 @@
   <a href="../primeview-gauzy/">Next project<strong>PrimeView Gauzy</strong></a>
 </nav>
 </main>
-<footer class="wrap"><span>© 2026 Rico Torres</span><a href="#home">Back to top <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V4M5 11l7-7 7 7"/></svg></a></footer>
+<footer class="wrap"><span>© 2026 Rico Torres</span><div><a href="../../impact/">Impact</a><a href="../../certifications/">Certifications</a><a href="../../ai-assisted/">AI-assisted engineering</a></div><a href="#home">Back to top <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V4M5 11l7-7 7 7"/></svg></a></footer>
 </body>
 </html>

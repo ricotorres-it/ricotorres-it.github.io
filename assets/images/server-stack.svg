@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 430" fill="none">
+  <defs>
+    <pattern id="mesh" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#5796b7" opacity=".33"/></pattern>
+    <linearGradient id="top" x2="1" y2="1"><stop stop-color="#1d5265"/><stop offset="1" stop-color="#102540"/></linearGradient>
+    <linearGradient id="face"><stop stop-color="#1b4766"/><stop offset="1" stop-color="#122e4b"/></linearGradient>
+    <g id="ports" stroke="#87bded" stroke-width="1.5"><path d="M0 0v13m5-13v13m5-13v13m5-13v13m5-13v13m5-13v13m5-13v13m5-13v13m5-13v13m5-13v13"/></g>
+    <g id="unit" stroke-linejoin="round">
+      <path d="m-148 0 148 68 148-68-148-68Z" fill="url(#top)" stroke="currentColor" stroke-width="1.7"/>
+      <path d="m-148 0 148 68v39l-148-68Z" fill="url(#face)" stroke="currentColor"/>
+      <path d="M0 68 148 0v39L0 107Z" fill="#102541" stroke="currentColor"/>
+      <path d="m-141 31 134 62m-134-57L-7 98" stroke="#357097"/>
+      <g transform="translate(-127 22) skewY(24.7)"><circle r="4" fill="#62f4c1"/><circle cx="14" r="3.5" fill="#94d2fa"/><circle cx="28" r="3.5" fill="#569be3"/></g>
+      <use href="#ports" transform="translate(75 47) skewY(-24.7)"/>
+    </g>
+    <g id="wires">
+      <path d="m140 34 80-36v-37m-80 128 96-44V22m-96 120 106-48V74M70-17l108-49v-27" stroke="#39748c" stroke-width="1.4"/>
+      <circle cx="220" cy="-39" r="4" fill="#62f4c1"/><circle cx="236" cy="22" r="3" fill="#88c8ff"/><circle cx="246" cy="74" r="3" fill="#88c8ff"/>
+      <path d="m58 156 121 55v22" stroke="#39748c" stroke-width="1.4"/>
+    </g>
+  </defs>
+  <rect x="0" y="0" width="520" height="430" fill="url(#mesh)"/>
+  <g transform="translate(260 142)">
+    <use href="#wires"/><use href="#wires" transform="scale(-1 1)"/>
+    <use href="#unit" y="118" color="#588bc3"/><use href="#unit" y="59" color="#79b9f0"/><use href="#unit" color="#62f4c1"/>
+    <path d="m-61-10 37 17-37 17" stroke="#62f4c1" stroke-width="8" stroke-linejoin="round"/>
+    <path d="m-16 25 53-24" stroke="#f2f7fb" stroke-width="8"/>
+  </g>
+  <g fill="#0c1929" stroke="#41718e">
+    <rect x="50" y="27" width="64" height="32" rx="6"/><rect x="397" y="27" width="82" height="32" rx="6"/>
+    <rect x="40" y="368" width="82" height="32" rx="6"/><rect x="394" y="368" width="90" height="32" rx="6"/>
+  </g>
+  <g fill="#94ceff" font-family="monospace" font-size="16" text-anchor="middle" letter-spacing="1">
+    <text x="82" y="49">GIT</text><text x="438" y="49">LINUX</text>
+    <text x="81" y="390">BUILD</text><text x="439" y="390">VERIFY</text>
+  </g>
+</svg>
