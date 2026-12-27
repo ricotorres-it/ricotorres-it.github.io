@@ -389,7 +389,7 @@ window.portfolioData = {
         "n8n"
       ],
       "category": "Web Application & API Integration",
-      "status": "Ongoing",
+      "status": "Completed",
       "featured": true,
       "problem": "Manual worklog transfers and fragmented operational reporting made time tracking and business administration difficult to reconcile.",
       "role": "Maintain production application deployments, review access controls, troubleshoot integrations, design reporting workflows, and validate changes with AI-assisted development.",
@@ -480,7 +480,7 @@ window.portfolioData = {
         "GitHub"
       ],
       "category": "Self-Hosted Web Application",
-      "status": "Ongoing",
+      "status": "Completed",
       "featured": false,
       "problem": "A standalone platform was needed to evaluate replacing separate commercial time tracking and task management tools.",
       "role": "Deploy, configure and maintain the web and API services; review permissions, resolve timer and database issues, and perform functional QA.",
@@ -501,7 +501,7 @@ window.portfolioData = {
       "results": [
         "Standalone web application deployed and customized",
         "Resolved timer and time zone issues during QA",
-        "Commercial software replacement evaluation remains ongoing"
+        "Evaluated Gauzy as a potential replacement for commercial software"
       ],
       "diagram": [
         {
@@ -540,7 +540,7 @@ window.portfolioData = {
         },
         {
           "title": "Pilot and review",
-          "detail": "Validate application behavior during QA; replacement evaluation remains ongoing."
+          "detail": "Validated application behavior during the replacement evaluation."
         }
       ],
       "impact": "Standalone web application deployed and customized"
@@ -571,7 +571,7 @@ window.portfolioData = {
         "Remotion"
       ],
       "category": "Windows Application & Release Engineering",
-      "status": "Ongoing",
+      "status": "Completed",
       "featured": false,
       "problem": "Employees need a reliable desktop time tracker that synchronizes with the standalone workforce platform and is maintainable across releases.",
       "role": "Customize timer functionality, investigate sync and task-switching issues, perform installer QA, and maintain scripted packaging and release workflows.",
@@ -593,7 +593,7 @@ window.portfolioData = {
       "results": [
         "Packaged and validated versioned Windows installers",
         "Tested timer behavior, task switching and screenshot controls",
-        "Maintained release verification and recovery procedures; further QA ongoing"
+        "Maintained release verification and recovery procedures"
       ],
       "diagram": [
         {
@@ -664,7 +664,7 @@ window.portfolioData = {
         "PowerShell"
       ],
       "category": "n8n & OpenAI Process Automation",
-      "status": "Ongoing",
+      "status": "Completed",
       "featured": false,
       "problem": "Recurring inspection, data collection and reporting tasks require consistent handling and create avoidable manual work.",
       "role": "Translate operational requirements into workflows, configure API integrations, review results and troubleshoot retries and reporting behavior.",
