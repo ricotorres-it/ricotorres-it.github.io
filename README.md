@@ -1,6 +1,6 @@
 # Rico Torres portfolio
 
-Static HTML for GitHub Pages. The root homepage features selected work, technical skills, experience and contact details. The existing project routes, redacted screenshots, opt-in video walkthroughs and printable résumé remain available.
+Static HTML for GitHub Pages. The homepage highlights business impact, selected work, technical skills, experience and contact details. Maintain the ten approved, ranked achievements in `_portfolio/impact.json`. The homepage metrics and plain-language project summaries live in `_portfolio/render.cjs`. The existing project routes, redacted screenshots, opt-in video walkthroughs and printable résumé remain available.
 
 ## Editing
 

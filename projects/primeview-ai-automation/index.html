@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080f1e">
+  <meta name="theme-color" content="#080f19">
   <title>PrimeView AI Workflow Automation Case Study | Rico Torres</title>
   <meta name="description" content="Automated recurring IT operations, scheduled reporting, API integrations and AI-assisted data processing.">
   <link rel="canonical" href="https://ricotorres-it.github.io/projects/primeview-ai-automation/">
@@ -19,21 +19,23 @@
   
   <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
   <script>try{if(localStorage.getItem('rico-theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
-  <link rel="stylesheet" href="../../assets/css/portfolio.css">
-  <script defer src="../../assets/js/portfolio.js"></script>
+  <link rel="stylesheet" href="../../assets/css/portfolio.css?v=3">
+  <script defer src="../../assets/js/portfolio.js?v=3"></script>
   <script defer src="../../assets/js/engineering-enhancements.js"></script>
 </head>
 <body>
 <a class="skip" href="#main-content">Skip to content</a>
 <header class="mast">
   <div class="wrap header-row">
-    <a href="../../" class="brand"><svg aria-hidden="true" width="43" height="32" viewBox="0 0 54 40"><path fill="#509aff" d="M2 5h18c14 0 15 18 3 20l6 10H18l-7-14h7c6 0 6-8 1-8H2Z"/><path fill="currentColor" d="M29 5h25l-3 8h-8v22h-9V13h-1Z"/><path fill="#509aff" d="M2 17h7v18H2Z"/></svg> Rico Torres</a>
+    <a href="../../" class="brand"><img src="../../assets/images/favicon.svg" width="36" height="36" alt=""> Rico Torres</a>
     <nav id="menu" aria-label="Main">
       <a href="../../">Home</a>
-      <a href="../../#work" aria-current="page">Work</a>
-      <a href="../../#experience">Experience</a>
-      <a href="../../#about">About</a>
-      <a href="../../#contact">Contact</a>
+      <a href="../../impact/">Impact</a>
+      <a href="../../projects/" aria-current="page">Projects</a>
+      <a href="../../skills/">Skills</a>
+      <a href="../../experience/">Experience</a>
+      <a href="../../about/">About</a>
+      <a href="../../contact/">Contact</a>
     </nav>
     <div class="controls">
       <button id="theme" aria-label="Switch to light mode" hidden><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.7 14.5a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg></button>
@@ -47,8 +49,7 @@
 <section class="detail-hero case-head">
   <div>
     <div class="mono">n8n &amp; OpenAI Process Automation · Completed</div>
-    <h1>PrimeView AI Workflow Automation</h1><p>Develop n8n workflows for repetitive IT tasks, operational reporting, data synchronization and notifications. Integrate and test OpenAI-assisted classification and report summarization.</p>
-    <div class="tags"><span>n8n</span><span>OpenAI API</span><span>REST APIs</span><span>Webhooks</span><span>Slack</span><span>Google Sheets</span><span>Bash</span><span>PowerShell</span></div>
+    <h1>PrimeView AI Workflow Automation</h1><p>I brought recurring data collection, reporting and notifications into scheduled workflows with human review.</p>
     <div class="actions"><a class="btn primary" href="#project-demo">Watch demo</a><a class="link" href="../">All projects <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
   </div>
   <a href="../../assets/images/project-screenshots/n8n-workflow-list.webp" data-pv-screenshot><img src="../../assets/images/project-screenshots/n8n-workflow-list.webp" alt="Historical n8n workflow list showing speed-test collection and OpenAI connection testing" loading="lazy"></a>
@@ -64,10 +65,12 @@
   <div class="pv-demo-actions"><span>Actual screenshots · Conceptual diagrams · Proposed workflow not implemented · No autoplay</span><a href="../../assets/videos/ai-automation.mp4?v=20261222-proposal1" download>Download demo (MP4)</a></div>
   <details id="pv-demo-transcript" class="pv-demo-transcript"><summary>Read walkthrough transcript</summary><ol><li><strong>Automate repetitive IT operations</strong>: Self-hosted n8n workflows for scheduled checks, data collection and reporting.</li><li><strong>AI-assisted processing</strong>: Use OpenAI where appropriate to classify data or summarize reports with human review.</li><li><strong>Automation &amp; reporting flow</strong>: Conceptual workflow · AI is optional, not required for every run</li><li><strong>Repeatable operational reporting</strong>: Develop scheduled workflows, validate outputs and monitor exceptions to reduce repetitive manual effort.</li><li><strong>Proposed: IT health &amp; backup reporting (not implemented)</strong>: Schedule read-only infrastructure health, website availability and backup status checks; apply deterministic severity rules and deduplication, optionally use AI to summarize exceptions, notify Slack and log results to Google Sheets for human review. No secrets are sent to AI and no automatic remediation occurs.</li><li><strong>Expected operational impact (not measured)</strong>: Less repetitive manual checking, faster exception triage, and an accountable audit trail for human-approved next steps.</li></ol></details>
 </section>
-<section class="detail-card"><h2>What I implemented</h2><ul><li>Develop and implement automated workflows using n8n to streamline repetitive IT tasks, business processes, and scheduled operations.</li><li>Build automated reporting and data processing workflows through API integrations, enabling centralized reporting, data synchronization, and automated notifications.</li><li>Integrate OpenAI for intelligent data classification, report summarization, and AI-assisted task processing to improve operational efficiency and reduce manual workload.</li></ul>
+<details class="technical"><summary>Technical details</summary>
+<section class="detail-card"><h2>What I implemented</h2><p>Develop n8n workflows for repetitive IT tasks, operational reporting, data synchronization and notifications. Integrate and test OpenAI-assisted classification and report summarization.</p><div class="tags"><span>n8n</span><span>OpenAI API</span><span>REST APIs</span><span>Webhooks</span><span>Slack</span><span>Google Sheets</span><span>Bash</span><span>PowerShell</span></div><ul><li>Develop and implement automated workflows using n8n to streamline repetitive IT tasks, business processes, and scheduled operations.</li><li>Build automated reporting and data processing workflows through API integrations, enabling centralized reporting, data synchronization, and automated notifications.</li><li>Integrate OpenAI for intelligent data classification, report summarization, and AI-assisted task processing to improve operational efficiency and reduce manual workload.</li></ul>
   <details><summary>Key features</summary><ul><li>Scheduled IT reporting and recurring workflows</li><li>API-based data collection and synchronization</li><li>Slack notifications and reporting</li><li>AI-assisted classification and summarization</li></ul></details></section>
 <section class="detail-card"><h2>Architecture</h2><p>Self-hosted n8n orchestrates scheduled and API-based workflows; OpenAI supports selected data processing tasks.</p>
   <h3>Conceptual workflow</h3>
+  <ol class="pipeline"><li>Scheduled or API inputs</li><li>Self-hosted n8n</li><li>Optional AI processing</li><li>Reporting and notifications</li><li>Human review</li></ol>
   <details><summary>Scheduled or API inputs</summary><p>Recurring operational tasks and authorized source data trigger workflows.</p></details>
   <details><summary>Self-hosted n8n</summary><p>Workflow nodes collect, validate and transform operational data.</p></details>
   <details><summary>Optional AI processing</summary><p>OpenAI-assisted classification or summarization is used where appropriate; not every workflow uses AI.</p></details>
@@ -85,12 +88,13 @@
   <li><strong>Monitor and improve</strong><p>Check run results, exceptions and reporting accuracy; adjust the workflow as needed.</p></li></ol>
   <a class="link" href="../../ai-assisted/#case-studies">My responsibilities and AI assistance <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
 </section>
+</details>
 
 <nav aria-label="Project navigation" class="project-nav">
   <a href="../primeview-desktop-timer/">Previous project<strong>PrimeView Desktop Timer</strong></a>
   <a href="../primeview-nexus/">Next project<strong>PrimeView Nexus</strong></a>
 </nav>
 </main>
-<footer class="wrap"><span>© 2026 Rico Torres</span><a href="#home">Back to top <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V4M5 11l7-7 7 7"/></svg></a></footer>
+<footer class="wrap"><span>© 2026 Rico Torres</span><div><a href="../../impact/">Impact</a><a href="../../certifications/">Certifications</a><a href="../../ai-assisted/">AI-assisted engineering</a></div><a href="#home">Back to top <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V4M5 11l7-7 7 7"/></svg></a></footer>
 </body>
 </html>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080f1e">
+  <meta name="theme-color" content="#080f19">
   <title>PrimeView Gauzy Case Study | Rico Torres</title>
   <meta name="description" content="Standalone, self-hosted workforce time tracking, project and task management platform.">
   <link rel="canonical" href="https://ricotorres-it.github.io/projects/primeview-gauzy/">
@@ -19,21 +19,23 @@
   
   <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
   <script>try{if(localStorage.getItem('rico-theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
-  <link rel="stylesheet" href="../../assets/css/portfolio.css">
-  <script defer src="../../assets/js/portfolio.js"></script>
+  <link rel="stylesheet" href="../../assets/css/portfolio.css?v=3">
+  <script defer src="../../assets/js/portfolio.js?v=3"></script>
   <script defer src="../../assets/js/engineering-enhancements.js"></script>
 </head>
 <body>
 <a class="skip" href="#main-content">Skip to content</a>
 <header class="mast">
   <div class="wrap header-row">
-    <a href="../../" class="brand"><svg aria-hidden="true" width="43" height="32" viewBox="0 0 54 40"><path fill="#509aff" d="M2 5h18c14 0 15 18 3 20l6 10H18l-7-14h7c6 0 6-8 1-8H2Z"/><path fill="currentColor" d="M29 5h25l-3 8h-8v22h-9V13h-1Z"/><path fill="#509aff" d="M2 17h7v18H2Z"/></svg> Rico Torres</a>
+    <a href="../../" class="brand"><img src="../../assets/images/favicon.svg" width="36" height="36" alt=""> Rico Torres</a>
     <nav id="menu" aria-label="Main">
       <a href="../../">Home</a>
-      <a href="../../#work" aria-current="page">Work</a>
-      <a href="../../#experience">Experience</a>
-      <a href="../../#about">About</a>
-      <a href="../../#contact">Contact</a>
+      <a href="../../impact/">Impact</a>
+      <a href="../../projects/" aria-current="page">Projects</a>
+      <a href="../../skills/">Skills</a>
+      <a href="../../experience/">Experience</a>
+      <a href="../../about/">About</a>
+      <a href="../../contact/">Contact</a>
     </nav>
     <div class="controls">
       <button id="theme" aria-label="Switch to light mode" hidden><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.7 14.5a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg></button>
@@ -47,8 +49,7 @@
 <section class="detail-hero case-head">
   <div>
     <div class="mono">Self-Hosted Web Application · Completed</div>
-    <h1>PrimeView Gauzy</h1><p>Deploy and customize the open-source Ever Gauzy web application on Linux for employee time tracking, tasks and projects. Evaluate its reliability as a potential commercial software replacement.</p>
-    <div class="tags"><span>Linux</span><span>Node.js</span><span>PostgreSQL</span><span>REST APIs</span><span>RBAC</span><span>GitHub</span></div>
+    <h1>PrimeView Gauzy</h1><p>I set up a company-hosted alternative to paid time tracking and project management tools for evaluation.</p>
     <div class="actions"><a class="btn primary" href="#project-demo">Watch demo</a><a class="link" href="../">All projects <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
   </div>
   <a href="../../assets/images/project-screenshots/gauzy-task-creation.webp" data-pv-screenshot><img src="../../assets/images/project-screenshots/gauzy-task-creation.webp" alt="Gauzy task creation interface from the PrimeView pilot" loading="lazy"></a>
@@ -64,10 +65,12 @@
   <div class="pv-demo-actions"><span>Actual screenshots · Conceptual diagrams · No autoplay</span><a href="../../assets/videos/gauzy.mp4" download>Download demo (MP4)</a></div>
   <details id="pv-demo-transcript" class="pv-demo-transcript"><summary>Read walkthrough transcript</summary><ol><li><strong>Standalone time &amp; task management</strong>: Self-hosted Ever Gauzy, customized for workforce workflows and project tasks.</li><li><strong>Controlled task access</strong>: Configure role-based access, employee privacy and task visibility across the platform.</li><li><strong>Gauzy architecture</strong>: Conceptual architecture · independent of Nexus</li><li><strong>Deployment &amp; pilot QA</strong>: Validate role boundaries, timer starts, task visibility and time-zone handling. The replacement evaluation was underway at the time of recording.</li></ol></details>
 </section>
-<section class="detail-card"><h2>What I implemented</h2><ul><li>Deploy and customize open-source Ever Gauzy on Linux as a standalone platform for employee time tracking, task management, and project management.</li><li>Configure role-based access control (RBAC), employee data privacy, screenshot permissions, task visibility, and task migration workflows.</li><li>Troubleshoot REST API, database, timer, and time zone issues; validate application reliability as part of a commercial software replacement evaluation.</li></ul>
+<details class="technical"><summary>Technical details</summary>
+<section class="detail-card"><h2>What I implemented</h2><p>Deploy and customize the open-source Ever Gauzy web application on Linux for employee time tracking, tasks and projects. Evaluate its reliability as a potential commercial software replacement.</p><div class="tags"><span>Linux</span><span>Node.js</span><span>PostgreSQL</span><span>REST APIs</span><span>RBAC</span><span>GitHub</span></div><ul><li>Deploy and customize open-source Ever Gauzy on Linux as a standalone platform for employee time tracking, task management, and project management.</li><li>Configure role-based access control (RBAC), employee data privacy, screenshot permissions, task visibility, and task migration workflows.</li><li>Troubleshoot REST API, database, timer, and time zone issues; validate application reliability as part of a commercial software replacement evaluation.</li></ul>
   <details><summary>Key features</summary><ul><li>Employee time tracking and project/task management</li><li>Role-based access and employee screenshot privacy</li><li>Task visibility and migration workflows</li><li>REST API, timer and time zone troubleshooting</li></ul></details></section>
 <section class="detail-card"><h2>Architecture</h2><p>Standalone Ever Gauzy web and API services on Linux with PostgreSQL; independent of Nexus.</p>
   <h3>Conceptual workflow</h3>
+  <ol class="pipeline"><li>Web application</li><li>Gauzy API</li><li>PostgreSQL</li><li>Windows timer</li><li>Administration</li></ol>
   <details><summary>Web application</summary><p>The workforce interface provides task, project and time-tracking workflows.</p></details>
   <details><summary>Gauzy API</summary><p>Standalone Node.js application services handle authorized workforce operations.</p></details>
   <details><summary>PostgreSQL</summary><p>Persistent data supports task, employee and timer records.</p></details>
@@ -85,12 +88,13 @@
   <li><strong>Pilot and review</strong><p>Validated application behavior during the replacement evaluation.</p></li></ol>
   <a class="link" href="../../ai-assisted/#case-studies">My responsibilities and AI assistance <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
 </section>
+</details>
 
 <nav aria-label="Project navigation" class="project-nav">
   <a href="../primeview-nexus/">Previous project<strong>PrimeView Nexus</strong></a>
   <a href="../primeview-desktop-timer/">Next project<strong>PrimeView Desktop Timer</strong></a>
 </nav>
 </main>
-<footer class="wrap"><span>© 2026 Rico Torres</span><a href="#home">Back to top <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V4M5 11l7-7 7 7"/></svg></a></footer>
+<footer class="wrap"><span>© 2026 Rico Torres</span><div><a href="../../impact/">Impact</a><a href="../../certifications/">Certifications</a><a href="../../ai-assisted/">AI-assisted engineering</a></div><a href="#home">Back to top <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V4M5 11l7-7 7 7"/></svg></a></footer>
 </body>
 </html>
